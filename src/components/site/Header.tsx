@@ -18,7 +18,6 @@ export function Header() {
     { to: "/technology", label: t.nav.technology },
     { to: "/resources", label: t.nav.resources },
     { to: "/about", label: t.nav.about },
-    { to: "/contact", label: t.nav.contact },
   ] as const;
 
   useEffect(() => {
@@ -95,6 +94,13 @@ export function Header() {
           </nav>
 
           <LanguageToggle locale={locale} onChange={switchLocale} label={t.common.language} />
+
+          <Link
+            to="/contact"
+            className="inline-flex items-center rounded-full bg-foreground px-4 py-2 text-sm text-background transition hover:opacity-90"
+          >
+            {t.nav.contact}
+          </Link>
         </div>
 
         <button
@@ -121,6 +127,13 @@ export function Header() {
                 {item.label}
               </Link>
             ))}
+            <Link
+              to="/contact"
+              onClick={() => setOpen(false)}
+              className="inline-flex w-fit items-center rounded-full bg-foreground px-4 py-2 text-sm text-background"
+            >
+              {t.nav.contact}
+            </Link>
             <LanguageToggle
               locale={locale}
               onChange={switchLocale}

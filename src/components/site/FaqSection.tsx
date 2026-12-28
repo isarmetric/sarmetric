@@ -16,26 +16,23 @@ export function FaqSection({
   faqs: FaqEntry[];
 }) {
   return (
-    <section className="border-t border-border">
-      <div className="container-x py-24 md:py-32">
-        <div className="grid md:grid-cols-12 gap-12 mb-12">
-          <div className="md:col-span-4 text-xs uppercase tracking-[0.3em] text-muted-foreground">
-            {eyebrow}
-          </div>
-          <h2 className="md:col-span-8 text-display text-section max-w-3xl">{title}</h2>
+    <section>
+      <div className="container-x py-20 md:py-28">
+        <div className="mb-10 max-w-3xl">
+          <h2 className="text-display text-section">{title}</h2>
         </div>
-        <Accordion type="single" collapsible className="max-w-3xl md:ml-auto">
-          {faqs.map((faq, index) => (
-            <AccordionItem key={faq.question} value={`item-${index}`}>
-              <AccordionTrigger className="text-base text-foreground">
-                {faq.question}
-              </AccordionTrigger>
-              <AccordionContent className="text-foreground/70 text-base leading-relaxed">
-                {faq.answer}
-              </AccordionContent>
-            </AccordionItem>
-          ))}
-        </Accordion>
+        <div className="rounded-[1.25rem] border border-white/10 bg-card/80 px-6 md:px-8">
+          <Accordion type="single" collapsible>
+            {faqs.map((faq, index) => (
+              <AccordionItem key={faq.question} value={`item-${index}`}>
+                <AccordionTrigger className="text-base text-foreground">{faq.question}</AccordionTrigger>
+                <AccordionContent className="text-base leading-relaxed text-foreground/70">
+                  {faq.answer}
+                </AccordionContent>
+              </AccordionItem>
+            ))}
+          </Accordion>
+        </div>
       </div>
     </section>
   );

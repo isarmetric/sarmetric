@@ -7,42 +7,42 @@ export const siteFaqs: FaqEntry[] = [
   {
     question: "What is InSAR analytics?",
     answer:
-      "InSAR analytics turns satellite radar interferometry into usable intelligence: displacement maps, time series, trends and alerts. SAR Metrics processes SAR stacks and delivers results through dashboards, files and APIs so teams can manage ground and structural risk.",
+      "InSAR analytics converts satellite interferometric measurements into displacement maps, time series, trends and alerts. SAR Metrics processes series of SAR images and makes the results available on a web platform, as files and by API, so teams can manage the risk from ground and structural movement.",
   },
   {
-    question: "How accurate is millimetric ground monitoring from space?",
+    question: "How accurate is satellite displacement measurement?",
     answer:
-      "Under suitable geometry and coherence, InSAR can resolve millimeter-scale line-of-sight displacement on persistent scatterers. Accuracy depends on satellite geometry, atmosphere, land cover and processing method — which is why we tune products per asset and region.",
+      "With suitable viewing geometry and signal coherence, InSAR measures the displacement of persistent scatterers along the satellite line of sight with accuracy up to 1mm, comparable to ground-based methods under suitable conditions. Accuracy depends on viewing geometry, atmospheric conditions, land cover and the processing method. We scope the analysis to the asset and region.",
   },
   {
-    question: "Does space monitoring work through clouds and at night?",
+    question: "Does space monitoring work through cloud and at night?",
     answer:
-      "Yes. Synthetic Aperture Radar is an active microwave sensor, so acquisitions continue through cloud, smoke and darkness. That reliability is a core reason operators choose SAR-based space monitoring over optical-only approaches.",
+      "Yes. Synthetic Aperture Radar (SAR) is an active microwave sensor, so it images the ground through cloud and smoke, including at night. That reliability is one of the main reasons radar is chosen over optical imagery alone for continuous monitoring.",
   },
   {
-    question: "Which industries use SAR Metrics InSAR solutions?",
+    question: "Which industries are SAR Metrics InSAR solutions designed for?",
     answer:
-      "We support infrastructure owners, mining operators, insurers, oil & gas producers, civil protection teams and structural engineers — anywhere millimetric movement intelligence reduces risk or clarifies liability.",
+      "Our solutions are designed for road and rail infrastructure operators, construction companies and developers, mines, the oil and gas sector, insurers and civil protection services. They apply wherever knowing about millimeter-scale displacement reduces risk or helps establish liability.",
   },
   {
-    question: "Can you reconstruct historical movement?",
+    question: "Can past displacement be reconstructed?",
     answer:
-      "Yes. Stacked SAR archives allow historical reconstruction of displacement, often back to the early 1990s depending on coverage. Archive studies help forensics, baseline design and claims assessment.",
+      "Yes. SAR archives make it possible to reconstruct displacement history, often back to the early 1990s depending on coverage of the area. Archive analysis helps to establish the cause of damage, define a baseline and assess whether claims are justified.",
   },
   {
     question: "How are results delivered?",
     answer:
-      "Deliverables include displacement maps, point time series, GeoJSON/raster/tabular exports, dashboards and alerting APIs. We match delivery to how your engineers and risk teams already work.",
+      "Results include displacement maps, point time series, exports to GeoJSON, raster and tabular formats, a web platform and an alerting API. We match the delivery format to how your engineers and risk teams work.",
   },
   {
-    question: "What is the difference between wide-area and focused monitoring?",
+    question: "What is the difference between wide-area and site-level monitoring?",
     answer:
-      "Wide-area monitoring screens regions and portfolios for hotspots. Focused monitoring increases spatial and temporal sampling over critical assets once risk locations are known. Many programs use both.",
+      "Wide-area monitoring is a fast screening of entire regions and portfolios that shows which places need attention. Site-level monitoring increases the detail and frequency of measurement over critical assets once the risk locations are known. Many programs combine both.",
   },
   {
     question: "How do we get started?",
     answer:
-      "Tell us the asset or region you need to see. We review available SAR coverage, propose a monitoring design, and can often show an initial sample from archive data before you commit to an operational program.",
+      "Tell us the asset or area. We check the available SAR data, propose a monitoring design and, in many cases, show initial results from archive data before you commit to ongoing monitoring.",
   },
 ];
 
@@ -50,17 +50,17 @@ export const insarAnalyticsFaqs: FaqEntry[] = [
   {
     question: "How is InSAR analytics different from raw SAR imagery?",
     answer:
-      "Raw SAR images show radar backscatter. InSAR analytics extracts displacement from phase change across time, then converts that into maps, trends and alerts operators can act on.",
+      "A raw SAR image shows how the surface reflects the radar signal. InSAR analytics derives displacement from phase changes over time and presents it as maps, trends and alerts that decisions can be based on.",
   },
   {
     question: "What decisions does InSAR analytics support?",
     answer:
-      "Typical decisions include where to inspect, when to slow production, whether a slope is accelerating, how a structure has moved since construction, and how to underwrite or assess ground-motion risk.",
+      "Most often: where to send an inspection, when to scale back operations, whether a slope is accelerating, how a structure has moved since construction finished, and how to assess ground-motion risk, for example when underwriting a policy.",
   },
   {
-    question: "Do you need instruments on the ground?",
+    question: "Are ground instruments needed?",
     answer:
-      "Ground instruments remain valuable for calibration and local confirmation. InSAR analytics complements them by providing wide coverage and long histories where sensors were never installed.",
+      "They are not required, but they remain useful for calibration and local confirmation of results. InSAR analytics adds wide coverage and many years of history, including in places where sensors were never installed.",
   },
 ];
 
@@ -68,34 +68,34 @@ export const insarSolutionsFaqs: FaqEntry[] = [
   {
     question: "What InSAR solutions does SAR Metrics offer?",
     answer:
-      "Industry-tuned monitoring for infrastructure, mining, insurance, oil & gas, geohazards and structural movement — all built on the same satellite radar foundation.",
+      "Monitoring for each industry: infrastructure and rail, mining, construction, oil and gas, insurance and geohazard protection. All solutions use the same satellite radar technology.",
   },
   {
-    question: "Can one program cover multiple asset types?",
+    question: "Can one program cover different types of assets?",
     answer:
-      "Yes. Many clients start with a regional baseline and then add focused monitoring on priority assets. Shared processing and delivery keep multi-asset programs coherent.",
+      "Yes. A typical program starts with a regional baseline and then adds site-level monitoring of priority assets. Shared processing and a single delivery format keep such a program consistent.",
   },
   {
-    question: "How quickly can a solution be stood up?",
+    question: "How quickly can monitoring start?",
     answer:
-      "Archive-based screening can often start within days to weeks depending on AOI size and product choice. Operational revisit cadence follows satellite availability and tasking.",
+      "Analysis based on archive data can usually start within days to weeks, depending on the size of the area and the scope of results. The frequency of ongoing measurement depends on satellite availability and the imaging schedule.",
   },
 ];
 
 export const spaceMonitoringFaqs: FaqEntry[] = [
   {
-    question: "What does space monitoring mean for asset owners?",
+    question: "What does space monitoring give asset owners and operators?",
     answer:
-      "It means watching ground and structural movement from orbit at scale — without waiting to instrument every kilometer of corridor or every facility in a portfolio.",
+      "The ability to observe ground and structural displacement from orbit at scale, without installing sensors on every kilometer of a route or at every asset in a portfolio.",
   },
   {
-    question: "Is space monitoring only for large regions?",
+    question: "Is space monitoring only suitable for large areas?",
     answer:
-      "No. The same SAR stack can support basin-scale screening and building-scale time series. Programs usually combine wide-area context with focused sites.",
+      "No. The same SAR data is used both to screen entire regions and to produce time series for individual buildings. Programs usually combine regional context with monitoring of selected assets.",
   },
   {
     question: "How does SAR Metrics space monitoring relate to InSAR?",
     answer:
-      "Our space monitoring service is InSAR-powered: satellite radar acquisitions, interferometric processing, analytics and alerting packaged for operational use.",
+      "Our space monitoring is based on InSAR. It covers radar image acquisition, interferometric processing, analytics and alerts, in a form ready for everyday use.",
   },
 ];

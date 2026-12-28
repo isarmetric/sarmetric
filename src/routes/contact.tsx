@@ -52,10 +52,10 @@ function ContactPage() {
         height="short"
       />
 
-      <section className="container-x py-24 md:py-32">
-        <div className="grid md:grid-cols-12 gap-12">
+      <section className="container-x py-20 md:py-28">
+        <div className="grid gap-6 md:grid-cols-12">
           <form
-            className="md:col-span-7 space-y-8"
+            className="space-y-8 rounded-[1.25rem] border border-white/10 bg-card/80 p-6 md:col-span-7 md:p-8"
             onSubmit={async (e) => {
               e.preventDefault();
               setSubmitting(true);
@@ -89,12 +89,12 @@ function ContactPage() {
             <Field label={t.contact.form.emailLabel} name="email" type="email" />
             <Field label={t.contact.form.companyLabel} name="company" />
             <div>
-              <label className="block text-xs uppercase tracking-[0.3em] text-muted-foreground mb-3">
+              <label className="mb-3 block text-xs uppercase tracking-[0.28em] text-muted-foreground">
                 {t.contact.form.industryLabel}
               </label>
               <select
                 name="industry"
-                className="w-full bg-transparent border-b border-border py-3 text-foreground focus:outline-none focus:border-foreground transition appearance-none"
+                className="w-full rounded-xl border border-white/10 bg-background/60 px-4 py-3 text-foreground transition focus:border-foreground focus:outline-none"
                 defaultValue=""
                 required
               >
@@ -109,20 +109,20 @@ function ContactPage() {
               </select>
             </div>
             <div>
-              <label className="block text-xs uppercase tracking-[0.3em] text-muted-foreground mb-3">
+              <label className="mb-3 block text-xs uppercase tracking-[0.28em] text-muted-foreground">
                 {t.contact.form.messageLabel}
               </label>
               <textarea
                 name="message"
                 rows={4}
-                className="w-full bg-transparent border-b border-border py-3 text-foreground focus:outline-none focus:border-foreground transition resize-none"
+                className="w-full resize-none rounded-xl border border-white/10 bg-background/60 px-4 py-3 text-foreground transition focus:border-foreground focus:outline-none"
                 required
               />
             </div>
             <div className="pt-2">
               <button
                 type="submit"
-                className="inline-flex items-center gap-2 px-6 py-3 bg-foreground text-background text-sm hover:opacity-90 transition disabled:opacity-50"
+                className="inline-flex items-center gap-2 rounded-full bg-foreground px-5 py-2.5 text-sm text-background transition hover:opacity-90 disabled:opacity-50"
                 disabled={sent || submitting}
               >
                 {sent ? t.contact.form.submitSuccess : submitting ? t.contact.form.submitSending : t.contact.form.submitIdle}
@@ -131,18 +131,15 @@ function ContactPage() {
             </div>
           </form>
 
-          <div className="md:col-span-5 md:pl-10 md:border-l md:border-border">
-            <div className="text-xs uppercase tracking-[0.3em] text-muted-foreground mb-8">
-              {t.contact.officeEyebrow}
-            </div>
+          <div className="rounded-[1.25rem] border border-white/10 bg-card/80 p-6 md:col-span-5 md:p-8">
             <ul className="space-y-8">
               <li>
-                <div className="text-display text-2xl mb-1">{t.footer.office.city}</div>
+                <div className="text-display mb-1 text-2xl">{t.footer.office.city}</div>
                 <div className="text-sm text-foreground/70">{t.footer.office.line1}</div>
                 {t.footer.office.line2 && <div className="text-sm text-foreground/70">{t.footer.office.line2}</div>}
               </li>
             </ul>
-            <div className="mt-12 pt-8 border-t border-border text-sm text-foreground/70 space-y-3">
+            <div className="mt-12 space-y-3 border-t border-white/10 pt-8 text-sm text-foreground/70">
               <div>
                 {t.contact.generalEnquiries}
                 <div className="text-foreground mt-1">{t.contact.email}</div>
@@ -160,7 +157,7 @@ function Field({ label, name, type = "text" }: { label: string; name: string; ty
     <div>
       <label
         htmlFor={name}
-        className="block text-xs uppercase tracking-[0.3em] text-muted-foreground mb-3"
+        className="mb-3 block text-xs uppercase tracking-[0.28em] text-muted-foreground"
       >
         {label}
       </label>
@@ -169,7 +166,7 @@ function Field({ label, name, type = "text" }: { label: string; name: string; ty
         name={name}
         type={type}
         required
-        className="w-full bg-transparent border-b border-border py-3 text-foreground focus:outline-none focus:border-foreground transition"
+        className="w-full rounded-xl border border-white/10 bg-background/60 px-4 py-3 text-foreground transition focus:border-foreground focus:outline-none"
       />
     </div>
   );

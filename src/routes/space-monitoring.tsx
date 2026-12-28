@@ -62,28 +62,28 @@ function SpaceMonitoringPage() {
         imageAlt="Earth horizon illustrating space monitoring from orbit"
       />
 
-      <section className="container-x py-24 md:py-32 space-y-20">
-        <div className="grid md:grid-cols-12 gap-10">
-          <h2 className="md:col-span-4 text-display text-3xl md:text-4xl">
+      <section className="container-x space-y-4 py-20 md:py-28">
+        <div className="grid gap-6 rounded-[1.25rem] border border-white/10 bg-card/80 p-6 md:grid-cols-12 md:p-8">
+          <h2 className="text-display text-3xl md:col-span-4 md:text-4xl">
             {t.landings.spaceMonitoring.whyFromSpace.title}
           </h2>
-          <div className="md:col-span-8 space-y-4 text-foreground/75 leading-relaxed">
+          <div className="space-y-4 leading-relaxed text-foreground/75 md:col-span-8">
             {t.landings.spaceMonitoring.whyFromSpace.paragraphs.map((p, i) => {
               const parts = p.split(/\{|\}/);
               return (
                 <p key={i}>
                   {parts.reduce<React.ReactNode[]>((acc, part, j) => {
-                    if (part === 'insarAnalytics') {
+                    if (part === "insarAnalytics") {
                       acc.push(
                         <Link key={j} to="/insar-analytics" className="underline underline-offset-4 hover:text-foreground">
                           {t.landings.spaceMonitoring.whyFromSpace.links.insarAnalytics}
-                        </Link>
+                        </Link>,
                       );
-                    } else if (part === 'insarSolutions') {
+                    } else if (part === "insarSolutions") {
                       acc.push(
                         <Link key={j} to="/insar-solutions" className="underline underline-offset-4 hover:text-foreground">
                           {t.landings.spaceMonitoring.whyFromSpace.links.insarSolutions}
-                        </Link>
+                        </Link>,
                       );
                     } else if (part) {
                       acc.push(part);
@@ -97,46 +97,48 @@ function SpaceMonitoringPage() {
         </div>
 
         <div>
-          <div className="text-xs uppercase tracking-[0.3em] text-muted-foreground mb-10">
-            {t.landings.spaceMonitoring.modes.eyebrow}
-          </div>
-          <div className="grid md:grid-cols-3 gap-10">
+          <div className="grid gap-4 md:grid-cols-3">
             {modes.map((mode) => (
-              <div key={mode.title} className="border-t border-border pt-6">
-                <h3 className="text-display text-2xl mb-3">{mode.title}</h3>
+              <div key={mode.title} className="rounded-[1.25rem] border border-white/10 bg-card/80 p-6 md:p-7">
+                <h3 className="text-display mb-3 text-2xl">{mode.title}</h3>
                 <p className="text-foreground/70">{mode.body}</p>
               </div>
             ))}
           </div>
         </div>
 
-        <div className="grid md:grid-cols-12 gap-10 border-t border-border pt-16">
-          <h2 className="md:col-span-4 text-display text-3xl md:text-4xl">
+        <div className="mt-8 grid gap-6 rounded-[1.25rem] border border-white/10 bg-card/80 p-6 md:grid-cols-12 md:p-8">
+          <h2 className="text-display text-3xl md:col-span-4 md:text-4xl">
             {t.landings.spaceMonitoring.fromOrbitToAction.title}
           </h2>
-          <div className="md:col-span-8 space-y-4 text-foreground/75 leading-relaxed">
+          <div className="space-y-4 leading-relaxed text-foreground/75 md:col-span-8">
             {t.landings.spaceMonitoring.fromOrbitToAction.paragraphs.map((p, i) => {
               const parts = p.split(/\{|\}/);
               return (
                 <p key={i}>
                   {parts.reduce<React.ReactNode[]>((acc, part, j) => {
-                    if (part === 'technology') {
+                    if (part === "technology") {
                       acc.push(
                         <Link key={j} to="/technology" className="underline underline-offset-4 hover:text-foreground">
                           {t.landings.spaceMonitoring.fromOrbitToAction.links.technology}
-                        </Link>
+                        </Link>,
                       );
-                    } else if (part === 'glossary') {
+                    } else if (part === "glossary") {
                       acc.push(
-                        <Link key={j} to="/resources/glossary/$term" params={{ term: 'space-monitoring' }} className="underline underline-offset-4 hover:text-foreground">
+                        <Link
+                          key={j}
+                          to="/resources/glossary/$term"
+                          params={{ term: "space-monitoring" }}
+                          className="underline underline-offset-4 hover:text-foreground"
+                        >
                           {t.landings.spaceMonitoring.fromOrbitToAction.links.glossary}
-                        </Link>
+                        </Link>,
                       );
-                    } else if (part === 'contact') {
+                    } else if (part === "contact") {
                       acc.push(
                         <Link key={j} to="/contact" className="underline underline-offset-4 hover:text-foreground">
                           {t.landings.spaceMonitoring.fromOrbitToAction.links.contact}
-                        </Link>
+                        </Link>,
                       );
                     } else if (part) {
                       acc.push(part);

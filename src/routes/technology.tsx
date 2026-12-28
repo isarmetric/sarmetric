@@ -68,23 +68,16 @@ function TechnologyPage() {
         imageAlt="SAR satellite over Earth enabling InSAR analytics"
       />
 
-      <section className="container-x py-24 md:py-36">
-        <div className="grid md:grid-cols-12 gap-12 mb-16">
-          <div className="md:col-span-4 text-xs uppercase tracking-[0.3em] text-muted-foreground">
-            {t.technology.howItWorks.eyebrow}
-          </div>
-          <h2 className="md:col-span-8 text-display text-section max-w-3xl">
-            {t.technology.howItWorks.title}
-          </h2>
+      <section className="container-x py-20 md:py-28">
+        <div className="mb-12 max-w-3xl">
+          <h2 className="text-display text-section">{t.technology.howItWorks.title}</h2>
         </div>
-        <ol className="grid md:grid-cols-2 gap-px bg-border">
+        <ol className="grid gap-4 md:grid-cols-2">
           {steps.map((s) => (
-            <li key={s.n} className="bg-background p-10 md:p-14">
-              <div className="text-xs tracking-[0.3em] text-muted-foreground mb-6">
-                {s.n}
-              </div>
-              <h3 className="text-display text-3xl mb-4">{s.title}</h3>
-              <p className="text-foreground/70">{s.body}</p>
+            <li key={s.n} className="rounded-[1.25rem] border border-white/10 bg-card/80 p-6 md:p-8">
+              <div className="text-xs tracking-[0.24em] text-muted-foreground">{s.n}</div>
+              <h3 className="text-display mt-3 text-2xl md:text-3xl">{s.title}</h3>
+              <p className="mt-3 text-sm leading-relaxed text-foreground/70">{s.body}</p>
             </li>
           ))}
         </ol>
@@ -92,23 +85,23 @@ function TechnologyPage() {
           {t.technology.howItWorks.footer
             .split(/\{|\}/)
             .reduce<React.ReactNode[]>((acc, part, i) => {
-              if (part === 'glossary') {
+              if (part === "glossary") {
                 acc.push(
                   <Link key={i} to="/resources/glossary" className="underline underline-offset-4 hover:text-foreground">
                     {t.technology.howItWorks.footerLinks.glossary}
-                  </Link>
+                  </Link>,
                 );
-              } else if (part === 'analytics') {
+              } else if (part === "analytics") {
                 acc.push(
                   <Link key={i} to="/insar-analytics" className="underline underline-offset-4 hover:text-foreground">
                     {t.technology.howItWorks.footerLinks.analytics}
-                  </Link>
+                  </Link>,
                 );
-              } else if (part === 'solutions') {
+              } else if (part === "solutions") {
                 acc.push(
                   <Link key={i} to="/insar-solutions" className="underline underline-offset-4 hover:text-foreground">
                     {t.technology.howItWorks.footerLinks.solutions}
-                  </Link>
+                  </Link>,
                 );
               } else if (part) {
                 acc.push(part);
@@ -118,32 +111,29 @@ function TechnologyPage() {
         </p>
       </section>
 
-      <section className="border-t border-border">
-        <div className="container-x py-24 md:py-32">
-          <div className="text-xs uppercase tracking-[0.3em] text-muted-foreground mb-10">
-            {t.technology.dataProducts.eyebrow}
-          </div>
-          <div className="grid md:grid-cols-2 gap-x-12 gap-y-10">
+      <section className="border-t border-white/10">
+        <div className="container-x py-20 md:py-28">
+          <div className="grid gap-4 md:grid-cols-2">
             {products.map((p) => (
-              <div key={p.title} className="border-t border-border pt-6">
-                <h3 className="text-display text-2xl mb-3">{p.title}</h3>
-                <p className="text-foreground/70">{p.body}</p>
+              <div key={p.title} className="rounded-[1.25rem] border border-white/10 bg-card/80 p-6 md:p-7">
+                <h3 className="text-display text-2xl">{p.title}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-foreground/70">{p.body}</p>
               </div>
             ))}
           </div>
           <p className="mt-12 text-foreground/70">
             {t.technology.dataProducts.footer.split(/\{|\}/).reduce<React.ReactNode[]>((acc, part, i) => {
-              if (part === 'spaceMonitoring') {
+              if (part === "spaceMonitoring") {
                 acc.push(
                   <Link key={i} to="/space-monitoring" className="underline underline-offset-4 hover:text-foreground">
                     {t.technology.dataProducts.footerLinks.spaceMonitoring}
-                  </Link>
+                  </Link>,
                 );
-              } else if (part === 'solutions') {
+              } else if (part === "solutions") {
                 acc.push(
                   <Link key={i} to="/solutions" className="underline underline-offset-4 hover:text-foreground">
                     {t.technology.dataProducts.footerLinks.solutions}
-                  </Link>
+                  </Link>,
                 );
               } else if (part) {
                 acc.push(part);
@@ -154,10 +144,7 @@ function TechnologyPage() {
         </div>
       </section>
 
-      <CTASection
-        title={t.technology.ctaTitle}
-        ctaLabel={t.technology.ctaLabel}
-      />
+      <CTASection title={t.technology.ctaTitle} ctaLabel={t.technology.ctaLabel} />
     </SiteLayout>
   );
 }

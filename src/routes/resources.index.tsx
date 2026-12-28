@@ -74,16 +74,16 @@ function ResourcesPage() {
       />
 
       <section className="container-x py-20 md:py-28">
-        <ul className="grid md:grid-cols-2 gap-x-12 gap-y-10">
+        <ul className="grid gap-4 md:grid-cols-2">
           {hubs.map((hub) => (
-            <li key={hub.to} className="border-t border-border pt-6">
-              <Link to={hub.to} className="group block">
-                <h2 className="text-display text-3xl mb-3 inline-flex items-center gap-2">
+            <li key={hub.to}>
+              <Link
+                to={hub.to}
+                className="group flex h-full flex-col rounded-[1.25rem] border border-white/10 bg-card/80 p-6 transition hover:border-white/25 md:p-8"
+              >
+                <h2 className="text-display mb-3 inline-flex items-center gap-2 text-3xl">
                   {hub.title}
-                  <ArrowRight
-                    size={18}
-                    className="opacity-40 transition group-hover:opacity-100"
-                  />
+                  <ArrowRight size={18} className="opacity-40 transition group-hover:opacity-100" />
                 </h2>
                 <p className="text-foreground/70">{hub.body}</p>
               </Link>

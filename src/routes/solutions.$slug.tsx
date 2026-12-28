@@ -58,7 +58,7 @@ export const Route = createFileRoute("/solutions/$slug")({
           <h1 className="text-display text-section">{t.solutionDetail.notFound}</h1>
           <Link
             to="/solutions"
-            className="mt-6 inline-flex items-center gap-2 text-foreground/80 hover:text-foreground"
+            className="mt-6 inline-flex items-center gap-2 rounded-full border border-white/20 px-5 py-2.5 text-sm text-foreground/85 transition hover:border-white/40 hover:text-foreground"
           >
             <ArrowLeft size={16} /> {t.solutionDetail.backToSolutions}
           </Link>
@@ -86,46 +86,37 @@ function SolutionDetail() {
         height="tall"
       />
 
-      <section className="container-x py-24 md:py-32">
-        <div className="grid md:grid-cols-12 gap-12">
-          <div className="md:col-span-4 text-xs uppercase tracking-[0.3em] text-muted-foreground">
-            {offering.title}
-          </div>
-          <div className="md:col-span-8">
-            <p className="text-xl md:text-2xl text-foreground/85 leading-snug mb-16">
-              {content.intro}
-            </p>
-            <div className="space-y-16">
-              <Block label={t.solutionDetail.challenge} body={content.challenge} />
-              <Block label={t.solutionDetail.approach} body={content.approach} />
-              <Block label={t.solutionDetail.outcome} body={content.outcome} />
-            </div>
-          </div>
+      <section className="container-x py-20 md:py-28">
+        <p className="mb-8 max-w-3xl text-xl leading-snug text-foreground/85 md:text-2xl">
+          {content.intro}
+        </p>
+        <div className="grid gap-4">
+          <Block label={t.solutionDetail.challenge} body={content.challenge} />
+          <Block label={t.solutionDetail.approach} body={content.approach} />
+          <Block label={t.solutionDetail.outcome} body={content.outcome} />
         </div>
       </section>
 
-      <section className="border-t border-border">
-        <div className="container-x py-20 md:py-28">
-          <div className="grid sm:grid-cols-3 gap-px bg-border">
+      <section className="border-t border-white/10">
+        <div className="container-x py-16 md:py-24">
+          <div className="grid gap-4 sm:grid-cols-3">
             {content.metrics.map((m) => (
-              <div key={m.label} className="bg-background p-8 md:p-10">
-                <div className="text-display text-3xl md:text-5xl mb-3">{m.value}</div>
-                <div className="text-xs uppercase tracking-[0.25em] text-muted-foreground">
-                  {m.label}
-                </div>
+              <div key={m.label} className="rounded-[1.25rem] border border-white/10 bg-card/80 p-6 md:p-8">
+                <div className="text-display mb-3 text-3xl md:text-5xl">{m.value}</div>
+                <div className="text-xs uppercase tracking-[0.24em] text-muted-foreground">{m.label}</div>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="border-t border-border">
-        <div className="container-x py-24 md:py-32">
-          <h2 className="text-display text-section max-w-3xl mb-16">{t.solutionDetail.includes}</h2>
-          <div className="grid md:grid-cols-3 gap-px bg-border">
+      <section className="border-t border-white/10">
+        <div className="container-x py-20 md:py-28">
+          <h2 className="text-display text-section mb-12 max-w-3xl">{t.solutionDetail.includes}</h2>
+          <div className="grid gap-4 md:grid-cols-3">
             {content.features.map((f) => (
-              <div key={f.title} className="bg-background p-8 md:p-10">
-                <h3 className="text-display text-xl md:text-2xl mb-3">{f.title}</h3>
+              <div key={f.title} className="rounded-[1.25rem] border border-white/10 bg-card/80 p-6 md:p-8">
+                <h3 className="text-display mb-3 text-xl md:text-2xl">{f.title}</h3>
                 <p className="text-sm text-foreground/70">{f.body}</p>
               </div>
             ))}
@@ -133,18 +124,15 @@ function SolutionDetail() {
         </div>
       </section>
 
-      <section className="border-t border-border">
-        <div className="container-x py-24 md:py-32 grid md:grid-cols-12 gap-12">
+      <section className="border-t border-white/10">
+        <div className="container-x grid gap-10 py-20 md:grid-cols-12 md:py-28">
           <div className="md:col-span-4">
-            <div className="text-xs uppercase tracking-[0.3em] text-muted-foreground mb-6">
-              {t.solutionDetail.deliverablesEyebrow}
-            </div>
             <h2 className="text-display text-section">{t.solutionDetail.deliverables}</h2>
           </div>
-          <ul className="md:col-span-8 divide-y divide-border border-y border-border">
+          <ul className="grid gap-4 md:col-span-8">
             {content.deliverables.map((d, i) => (
-              <li key={d} className="flex gap-6 py-6">
-                <span className="text-xs tracking-[0.3em] text-muted-foreground pt-1 w-10 shrink-0">
+              <li key={d} className="flex gap-6 rounded-[1.25rem] border border-white/10 bg-card/80 p-6">
+                <span className="w-10 shrink-0 pt-1 text-xs tracking-[0.24em] text-muted-foreground">
                   {String(i + 1).padStart(2, "0")}
                 </span>
                 <span className="text-lg text-foreground/85">{d}</span>
@@ -154,16 +142,13 @@ function SolutionDetail() {
         </div>
       </section>
 
-      <section className="border-t border-border">
-        <div className="container-x py-24 md:py-32">
-          <div className="text-xs uppercase tracking-[0.3em] text-muted-foreground mb-6">
-            {t.solutionDetail.useCasesEyebrow}
-          </div>
-          <h2 className="text-display text-section max-w-3xl mb-16">{t.solutionDetail.useCases}</h2>
-          <div className="grid md:grid-cols-3 gap-px bg-border">
+      <section className="border-t border-white/10">
+        <div className="container-x py-20 md:py-28">
+          <h2 className="text-display text-section mb-12 max-w-3xl">{t.solutionDetail.useCases}</h2>
+          <div className="grid gap-4 md:grid-cols-3">
             {content.useCases.map((u) => (
-              <div key={u.title} className="bg-background p-8 md:p-10">
-                <h3 className="text-display text-xl md:text-2xl mb-3">{u.title}</h3>
+              <div key={u.title} className="rounded-[1.25rem] border border-white/10 bg-card/80 p-6 md:p-8">
+                <h3 className="text-display mb-3 text-xl md:text-2xl">{u.title}</h3>
                 <p className="text-sm text-foreground/70">{u.body}</p>
               </div>
             ))}
@@ -171,21 +156,18 @@ function SolutionDetail() {
         </div>
       </section>
 
-      <section className="container-x py-20 md:py-28">
-        <div className="text-xs uppercase tracking-[0.3em] text-muted-foreground mb-10">
-          {t.solutionDetail.otherSolutionsEyebrow}
-        </div>
-        <div className="grid md:grid-cols-3 gap-px bg-border">
+      <section className="container-x py-16 md:py-24">
+        <div className="grid gap-4 md:grid-cols-3">
           {others.map((o) => (
             <Link
               key={o.slug}
               to={o.to}
-              className="group bg-background p-8 md:p-10 flex flex-col justify-between min-h-[220px]"
+              className="group flex min-h-[220px] flex-col justify-between overflow-hidden rounded-[1.25rem] border border-white/10 bg-card p-6 transition hover:border-white/25 md:p-8"
             >
-              <div className="text-xs tracking-[0.3em] text-muted-foreground">{o.number}</div>
+              <div className="text-xs tracking-[0.24em] text-muted-foreground">{o.number}</div>
               <div>
-                <h3 className="text-display text-2xl md:text-3xl mb-2">{o.title}</h3>
-                <span className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-foreground/70 group-hover:text-foreground transition">
+                <h3 className="text-display mb-2 text-2xl md:text-3xl">{o.title}</h3>
+                <span className="inline-flex items-center gap-2 text-sm text-foreground/70 transition group-hover:text-foreground">
                   {t.solutionDetail.open} <ArrowRight size={14} />
                 </span>
               </div>
@@ -201,9 +183,9 @@ function SolutionDetail() {
 
 function Block({ label, body }: { label: string; body: string }) {
   return (
-    <div className="border-t border-border pt-6">
-      <div className="text-xs tracking-[0.3em] text-muted-foreground mb-4">{label}</div>
-      <p className="text-xl md:text-2xl text-foreground/90 leading-snug">{body}</p>
+    <div className="rounded-[1.25rem] border border-white/10 bg-card/80 p-6 md:p-8">
+      <div className="mb-4 text-xs tracking-[0.24em] text-muted-foreground">{label}</div>
+      <p className="text-xl leading-snug text-foreground/90 md:text-2xl">{body}</p>
     </div>
   );
 }

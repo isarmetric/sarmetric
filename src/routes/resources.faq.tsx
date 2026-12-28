@@ -45,7 +45,7 @@ function ResourcesFaqPage() {
       <FaqSection eyebrow={t.faqPage.sectionEyebrow} title={t.faqPage.sectionTitle} faqs={t.faqs.site} />
 
       <section className="container-x pb-16">
-        <p className="max-w-3xl text-foreground/70">
+        <p className="max-w-3xl rounded-[1.25rem] border border-white/10 bg-card/80 p-6 text-foreground/70 md:p-8">
           {t.faqPage.footer.split(/\{|\}/).reduce<React.ReactNode[]>((acc, part, i) => {
             if (part === 'glossary') {
               acc.push(
