@@ -305,6 +305,7 @@ export type Messages = {
       groundCost: string;
       dronesCost: string;
       insarCost: string;
+      insarImageAlt: string;
     };
     explain: {
       eyebrow: string;

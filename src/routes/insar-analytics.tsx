@@ -66,13 +66,14 @@ function InsarAnalyticsPage() {
         imageAlt="Satellite radar supporting InSAR analytics"
       />
 
-      <section className="container-x py-24 md:py-32 space-y-20">
+      <section className="container-x space-y-4 py-20 md:py-28">
         {sections.map((section) => (
-          <div key={section.title} className="grid md:grid-cols-12 gap-10">
-            <h2 className="md:col-span-4 text-display text-3xl md:text-4xl">
-              {section.title}
-            </h2>
-            <div className="md:col-span-8 space-y-4 text-foreground/75 leading-relaxed">
+          <div
+            key={section.title}
+            className="grid gap-6 rounded-[1.25rem] border border-white/10 bg-card/80 p-6 md:grid-cols-12 md:gap-10 md:p-8"
+          >
+            <h2 className="text-display text-3xl md:col-span-4 md:text-4xl">{section.title}</h2>
+            <div className="space-y-4 leading-relaxed text-foreground/75 md:col-span-8">
               {section.body.map((paragraph) => (
                 <p key={paragraph}>{paragraph}</p>
               ))}
@@ -80,22 +81,19 @@ function InsarAnalyticsPage() {
           </div>
         ))}
 
-        <div className="grid md:grid-cols-12 gap-10 border-t border-border pt-16">
-          <h2 className="md:col-span-4 text-display text-3xl md:text-4xl">
+        <div className="rounded-[1.25rem] border border-white/10 bg-card/80 p-6 md:p-8">
+          <h2 className="text-display mb-8 text-3xl md:text-4xl">
             {t.landings.insarAnalytics.industries.title}
           </h2>
-          <ul className="md:col-span-8 grid sm:grid-cols-2 gap-6">
+          <ul className="grid gap-4 sm:grid-cols-2">
             {offerings.map((o) => (
-              <li key={o.slug} className="border-t border-border pt-4">
+              <li key={o.slug} className="rounded-[1.1rem] border border-white/10 bg-background/40 p-5">
                 <Link
                   to={o.to}
                   className="group inline-flex items-center gap-2 text-display text-2xl hover:text-foreground"
                 >
                   {o.title}
-                  <ArrowRight
-                    size={16}
-                    className="opacity-50 transition group-hover:opacity-100"
-                  />
+                  <ArrowRight size={16} className="opacity-50 transition group-hover:opacity-100" />
                 </Link>
                 <p className="mt-2 text-sm text-foreground/65">{o.tagline}</p>
               </li>
@@ -103,25 +101,30 @@ function InsarAnalyticsPage() {
           </ul>
         </div>
 
-        <p className="max-w-3xl text-foreground/70">
+        <p className="max-w-3xl pt-6 text-foreground/70">
           {t.landings.insarAnalytics.footer.split(/\{|\}/).reduce<React.ReactNode[]>((acc, part, i) => {
-            if (part === 'insarSolutions') {
+            if (part === "insarSolutions") {
               acc.push(
                 <Link key={i} to="/insar-solutions" className="underline underline-offset-4 hover:text-foreground">
                   {t.landings.insarAnalytics.footerLinks.insarSolutions}
-                </Link>
+                </Link>,
               );
-            } else if (part === 'spaceMonitoring') {
+            } else if (part === "spaceMonitoring") {
               acc.push(
                 <Link key={i} to="/space-monitoring" className="underline underline-offset-4 hover:text-foreground">
                   {t.landings.insarAnalytics.footerLinks.spaceMonitoring}
-                </Link>
+                </Link>,
               );
-            } else if (part === 'glossary') {
+            } else if (part === "glossary") {
               acc.push(
-                <Link key={i} to="/resources/glossary/$term" params={{ term: 'insar' }} className="underline underline-offset-4 hover:text-foreground">
+                <Link
+                  key={i}
+                  to="/resources/glossary/$term"
+                  params={{ term: "insar" }}
+                  className="underline underline-offset-4 hover:text-foreground"
+                >
                   {t.landings.insarAnalytics.footerLinks.glossary}
-                </Link>
+                </Link>,
               );
             } else if (part) {
               acc.push(part);
@@ -131,14 +134,8 @@ function InsarAnalyticsPage() {
         </p>
       </section>
 
-      <FaqSection
-        title={t.landings.insarAnalytics.faqTitle}
-        faqs={t.faqs.insarAnalytics}
-      />
-      <CTASection
-        title={t.landings.insarAnalytics.ctaTitle}
-        ctaLabel={t.landings.insarAnalytics.ctaLabel}
-      />
+      <FaqSection title={t.landings.insarAnalytics.faqTitle} faqs={t.faqs.insarAnalytics} />
+      <CTASection title={t.landings.insarAnalytics.ctaTitle} ctaLabel={t.landings.insarAnalytics.ctaLabel} />
     </SiteLayout>
   );
 }

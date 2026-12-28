@@ -9,7 +9,7 @@ export function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="mt-32 border-t border-border">
+    <footer className="mt-16 border-t border-white/10">
       <div className="container-x grid grid-cols-2 gap-10 py-16 md:grid-cols-5">
         <div className="col-span-2 md:col-span-1">
           <Link to="/" className="inline-flex items-center gap-3" aria-label="SAR Metrics home">

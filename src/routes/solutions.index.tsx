@@ -50,17 +50,17 @@ function SolutionsPage() {
       <section className="container-x py-20 md:py-28">
         <p className="mb-12 max-w-3xl text-foreground/70">
           {t.solutions.intro.split(/\{|\}/).reduce<React.ReactNode[]>((acc, part, i) => {
-            if (part === 'insarSolutions') {
+            if (part === "insarSolutions") {
               acc.push(
                 <Link key={i} to="/insar-solutions" className="underline underline-offset-4 hover:text-foreground">
                   {t.solutions.introLinks.insarSolutions}
-                </Link>
+                </Link>,
               );
-            } else if (part === 'insarAnalytics') {
+            } else if (part === "insarAnalytics") {
               acc.push(
                 <Link key={i} to="/insar-analytics" className="underline underline-offset-4 hover:text-foreground">
                   {t.solutions.introLinks.insarAnalytics}
-                </Link>
+                </Link>,
               );
             } else if (part) {
               acc.push(part);
@@ -68,24 +68,30 @@ function SolutionsPage() {
             return acc;
           }, [])}
         </p>
-        <ul className="divide-y divide-border border-y border-border">
+        <ul className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
           {offerings.map((o) => (
             <li key={o.slug}>
               <Link
                 to={o.to}
-                className="group grid md:grid-cols-12 gap-6 md:gap-10 py-10 md:py-14 items-center"
+                className="group flex h-full flex-col overflow-hidden rounded-[1.25rem] border border-white/10 bg-card transition hover:border-white/25"
               >
-                <div className="md:col-span-1 text-xs tracking-[0.3em] text-muted-foreground">
-                  {o.number}
+                <div className="relative aspect-[16/10] overflow-hidden">
+                  <img
+                    src={o.image}
+                    alt={`${o.title} InSAR monitoring`}
+                    className="h-full w-full object-cover transition duration-700 group-hover:scale-[1.04]"
+                    loading="lazy"
+                  />
+                  <div className="absolute left-4 top-4 rounded-full border border-white/15 bg-black/45 px-2.5 py-1 text-[11px] tracking-[0.2em] text-foreground/85 backdrop-blur-sm">
+                    {o.number}
+                  </div>
                 </div>
-                <div className="md:col-span-4">
-                  <h2 className="text-display text-3xl md:text-4xl">{o.title}</h2>
-                </div>
-                <p className="md:col-span-5 text-foreground/70">{o.tagline}</p>
-                <div className="md:col-span-2 md:text-right">
-                  <span className="inline-flex items-center gap-2 text-sm text-foreground/80 group-hover:text-foreground transition">
-                    {t.solutions.open} <ArrowRight size={16} />
-                  </span>
+                <div className="flex flex-1 flex-col p-6">
+                  <h2 className="text-display text-2xl">{o.title}</h2>
+                  <p className="mt-3 text-sm leading-relaxed text-foreground/70">{o.tagline}</p>
+                  <div className="mt-5 inline-flex items-center gap-2 text-sm text-foreground/80 group-hover:text-foreground">
+                    {t.solutions.open} <ArrowRight size={14} />
+                  </div>
                 </div>
               </Link>
             </li>

@@ -44,29 +44,29 @@ function GlossaryIndexPage() {
       />
 
       <section className="container-x py-20 md:py-28">
-        <ul className="divide-y divide-border border-y border-border">
+        <ul className="grid gap-4">
           {glossaryTerms.map((term) => (
             <li key={term.slug}>
               <Link
                 to="/resources/glossary/$term"
                 params={{ term: term.slug }}
-                className="grid md:grid-cols-12 gap-4 md:gap-8 py-8 group"
+                className="group grid gap-4 rounded-[1.25rem] border border-white/10 bg-card/80 p-6 transition hover:border-white/25 md:grid-cols-12 md:gap-8 md:p-7"
               >
-                <h2 className="md:col-span-4 text-display text-2xl md:text-3xl group-hover:text-foreground">
+                <h2 className="text-display text-2xl group-hover:text-foreground md:col-span-4 md:text-3xl">
                   {term.term}
                 </h2>
-                <p className="md:col-span-8 text-foreground/70">{term.shortDefinition}</p>
+                <p className="text-foreground/70 md:col-span-8">{term.shortDefinition}</p>
               </Link>
             </li>
           ))}
         </ul>
         <p className="mt-10 text-sm text-foreground/60">
           {t.glossary.index.footer.split(/\{|\}/).reduce<React.ReactNode[]>((acc, part, i) => {
-            if (part === 'faq') {
+            if (part === "faq") {
               acc.push(
                 <Link key={i} to="/resources/faq" className="underline underline-offset-4 hover:text-foreground">
                   {t.glossary.index.footerLink}
-                </Link>
+                </Link>,
               );
             } else if (part) {
               acc.push(part);

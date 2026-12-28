@@ -1,9 +1,9 @@
-import geohazards from "@/assets/offering-geohazards.jpg";
+import osowisko from "@/assets/osowisko.jpeg";
 // import mining from "@/assets/offering-mining.jpg";
 import mining from "@/assets/mining_v2.png";
 // import infrastructure from "@/assets/offering-infrastructure.jpg";
 import oilgas from "@/assets/offering-oilgas.jpg";
-import structural from "@/assets/offering-structural.jpg";
+import budynekMonitoring from "@/assets/budynek-monitoring.jpeg";
 import infrastructure from "@/assets/infrastructure_v2.png";
 import insurance from "@/assets/dark_city_mauricio-chavez.jpg";
 
@@ -23,9 +23,9 @@ export const offerings: Offering[] = [
     to: "/solutions/infrastructure",
     number: "01",
     title: "Infrastructure",
-    tagline: "Movement intelligence for safer infrastructure - from design to maintenance",
+    tagline: "We measure roads, bridges, railways and dams during design and maintenance.",
     description:
-      "Highways, bridges, dams, railways and pipelines monitored at millimeter precision through every phase of their lifecycle — InSAR solutions tuned for infrastructure operators.",
+      "We measure millimeter-scale displacement of highways, bridges, track beds, embankments, dams and pipelines throughout the asset's service life. The maps show which sections need attention before a failure.",
     image: infrastructure,
   },
   {
@@ -33,9 +33,9 @@ export const offerings: Offering[] = [
     to: "/solutions/mining",
     number: "02",
     title: "Mining",
-    tagline: "Early warnings and risk mitigation across mine assets",
+    tagline: "We measure ground, slope and tailings facility deformation and set alert thresholds.",
     description:
-      "Continuous monitoring of pit walls, tailings dams, waste piles and underground subsidence — with alerting thresholds tuned per asset using InSAR analytics.",
+      "We monitor pit slopes, waste dumps, tailings dams and subsidence above underground workings. Alert thresholds are set for each asset.",
     image: mining,
   },
   {
@@ -43,19 +43,19 @@ export const offerings: Offering[] = [
     to: "/solutions/insurance",
     number: "03",
     title: "Insurance",
-    tagline: "Independent ground-motion evidence for underwriting, claims and portfolio risk",
+    tagline: "We provide independent ground-motion data for underwriting and claims.",
     description:
-      "Portfolio-scale and site-specific InSAR analysis for subsidence, landslides and structural movement — supporting underwriting, exposure screening and claims assessment.",
+      "InSAR analysis covers whole portfolios and individual sites. It measures subsidence, landslides and building movement for underwriting, exposure review and claims verification.",
     image: insurance,
   },
   {
     slug: "oil-gas",
     to: "/solutions/oil-gas",
     number: "04",
-    title: "Oil & Gas",
-    tagline: "Subtle surface displacement for production and reservoir management",
+    title: "Oil and gas",
+    tagline: "We measure surface displacement above oil and gas reservoirs.",
     description:
-      "Track reservoir compaction and uplift, CO₂ storage integrity, and ground response around extraction sites — globally, repeatably — with InSAR space monitoring.",
+      "We measure reservoir compaction and uplift, CO₂ storage integrity, and ground movement around wells and facilities. The same method is used at every site.",
     image: oilgas,
   },
   {
@@ -63,20 +63,20 @@ export const offerings: Offering[] = [
     to: "/solutions/geohazards",
     number: "05",
     title: "Geohazards",
-    tagline: "Identifying at-risk locations and monitoring geohazards over wide areas",
+    tagline: "We detect landslides and subsidence across large areas.",
     description:
-      "Wide-area InSAR screening surfaces landslides, subsidence and tectonic motion across entire regions — long before they reach civil protection radars.",
-    image: geohazards,
+      "Wide-area InSAR screening shows active landslides, subsidence and tectonic motion across whole regions, before the changes are visible on the ground.",
+    image: osowisko,
   },
   {
     slug: "structural",
     to: "/solutions/structural",
     number: "06",
-    title: "Structural movement",
-    tagline: "Measuring ground and structural movement from space",
+    title: "Construction and buildings",
+    tagline: "We measure buildings and nearby ground before, during and after construction.",
     description:
-      "Building-by-building displacement histories across urban areas — from individual façades to entire districts — using archive and live SAR.",
-    image: structural,
+      "We produce a displacement history for each building, covering a single façade or a whole district, using archive and current data. Developers, contractors and property managers use that record.",
+    image: budynekMonitoring,
   },
 ];
 

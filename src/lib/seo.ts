@@ -64,7 +64,7 @@ export function websiteJsonLd() {
     name: SITE_NAME,
     url: SITE_URL,
     description:
-      "Satellite measurement of ground and infrastructure displacement, accurate to the millimeter. InSAR monitoring for construction, rail, mining and energy.",
+      "Satellite measurement of ground and infrastructure displacement, with accuracy up to 1mm. InSAR monitoring for construction, rail, mining and energy.",
     publisher: {
       "@type": "Organization",
       name: SITE_NAME,
@@ -177,7 +177,6 @@ export function pageHead({
 export function getSitemapPaths(): { path: string; priority: number; changefreq: string }[] {
   return [
     { path: "/", priority: 1, changefreq: "weekly" },
-    { path: "/llms.txt", priority: 0.5, changefreq: "monthly" },
     { path: "/solutions", priority: 0.9, changefreq: "weekly" },
     { path: "/solutions/infrastructure", priority: 0.8, changefreq: "monthly" },
     { path: "/solutions/mining", priority: 0.8, changefreq: "monthly" },

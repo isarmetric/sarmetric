@@ -3,14 +3,14 @@ import type { Messages } from "./types";
 export const en: Messages = {
   meta: {
     home: {
-      title: "InSAR Monitoring of Ground & Infrastructure | SAR Metrics",
+      title: "InSAR monitoring of ground and infrastructure | SAR Metrics",
       description:
-        "Satellite InSAR monitoring for construction, rail, infrastructure, mining and oil & gas. We detect millimeter-scale ground displacement before it becomes damage.",
+        "Satellite InSAR monitoring for construction, rail, infrastructure, mining and oil and gas. We measure millimeter-scale ground displacement before it becomes damage.",
     },
     about: {
-      title: "About – Satellite InSAR Monitoring | SAR Metrics",
+      title: "About satellite InSAR monitoring | SAR Metrics",
       description:
-        "SAR Metrics turns satellite radar data into displacement measurements of ground and structures. Meet the ESA BIC Poland-backed team and how we work.",
+        "SAR Metrics converts satellite radar data into displacement measurements of ground and structures. Meet the ESA BIC Poland-backed team and how we work.",
     },
     contact: {
       title: "Contact | SAR Metrics",
@@ -18,62 +18,62 @@ export const en: Messages = {
         "Tell us which asset or area you need to monitor. We check the available satellite data and show what displacement InSAR can measure there.",
     },
     technology: {
-      title: "How InSAR Works – Measuring Displacement from Orbit | SAR Metrics",
+      title: "How InSAR works: measuring displacement from orbit | SAR Metrics",
       description:
-        "How InSAR works: SAR radar imagery, interferometry, persistent scatterers (PS-InSAR) and displacement time series with millimeter accuracy.",
+        "How InSAR works: SAR radar imagery, interferometry, persistent scatterers (PS-InSAR) and displacement time series with accuracy up to 1mm.",
     },
     solutions: {
-      title: "InSAR Solutions by Industry | SAR Metrics",
+      title: "InSAR solutions by industry | SAR Metrics",
       description:
-        "InSAR monitoring for infrastructure and rail, mining, construction, oil & gas, insurance and geohazards: displacement measured to the millimeter from orbit.",
+        "InSAR monitoring for infrastructure and rail, mining, construction, oil and gas, insurance and geohazards. Displacement measured with accuracy up to 1mm from orbit.",
     },
     solutionTemplate: {
-      titleSuffix: "InSAR Monitoring | SAR Metrics",
+      titleSuffix: "InSAR monitoring | SAR Metrics",
       descriptionTemplate: (title: string, tagline: string) =>
         `${tagline}. Satellite InSAR monitoring for ${title.toLowerCase()} by SAR Metrics.`,
     },
     insarAnalytics: {
-      title: "InSAR Analytics – Displacement Maps & Alerts | SAR Metrics",
+      title: "InSAR analytics: displacement maps and alerts | SAR Metrics",
       description:
         "InSAR analytics: displacement maps, time series, trends and alerts for infrastructure, rail, construction, mining and energy. Delivered online and by API.",
     },
     insarSolutions: {
-      title: "InSAR Solutions for Industry & Infrastructure | SAR Metrics",
+      title: "InSAR solutions for industry and infrastructure | SAR Metrics",
       description:
-        "InSAR monitoring built for each industry: infrastructure and rail, mining, construction, oil & gas, insurance, geohazards. Early warning of ground displacement.",
+        "InSAR monitoring for each industry: infrastructure and rail, mining, construction, oil and gas, insurance, geohazards. Early warning of ground displacement.",
     },
     spaceMonitoring: {
-      title: "Space Monitoring with Satellite SAR & InSAR | SAR Metrics",
+      title: "Space monitoring with satellite SAR and InSAR | SAR Metrics",
       description:
         "Space monitoring with satellite radar: wide-area and site-level displacement measurement of ground and structures, day and night, regardless of cloud.",
     },
     resources: {
-      title: "InSAR Resources – Glossary & FAQ | SAR Metrics",
+      title: "InSAR resources: glossary and FAQ | SAR Metrics",
       description:
         "A glossary and answers to common questions about InSAR, satellite SAR radar and ground displacement monitoring.",
     },
     glossary: {
-      title: "InSAR & Space Monitoring Glossary | SAR Metrics",
+      title: "InSAR and space monitoring glossary | SAR Metrics",
       description:
         "Glossary of InSAR, PS-InSAR, SAR, interferometry, ground deformation, persistent scatterers and space monitoring, explained in plain language.",
     },
     glossaryTerm: {
-      titleTemplate: (term: string) => `${term} – InSAR Glossary | SAR Metrics`,
+      titleTemplate: (term: string) => `${term}: InSAR glossary | SAR Metrics`,
     },
     faq: {
-      title: "InSAR FAQ – Common Questions | SAR Metrics",
+      title: "InSAR FAQ: common questions | SAR Metrics",
       description:
         "Answers on InSAR monitoring: accuracy, weather independence, cost, industry use, how results are delivered and how to get started.",
     },
     offer: {
-      title: "InSAR Monitoring Offer – Cost, Benefits & Savings | SAR Metrics",
+      title: "InSAR monitoring offer: cost, benefits and savings | SAR Metrics",
       description:
-        "Infrastructure monitoring from orbit, to the millimeter, with history back to the 1990s. Price depends on terrain, frequency and accuracy. At the low end it can be about $25 per km² — less per square kilometre than ground instruments or drones.",
+        "Satellite InSAR measures infrastructure displacement with accuracy up to 1mm, with history back to the 1990s. Price depends on terrain, frequency and accuracy. At the low end it is about $25 per km², less per square kilometre than ground instruments or drones.",
     },
     notFound: {
-      title: "SAR Metrics – Satellite InSAR Monitoring",
+      title: "SAR Metrics satellite InSAR monitoring",
       description:
-        "Satellite measurement of ground and infrastructure displacement, accurate to the millimeter. InSAR monitoring for construction, rail, mining and energy.",
+        "Satellite measurement of ground and infrastructure displacement, with accuracy up to 1mm. InSAR monitoring for construction, rail, mining and energy.",
     },
   },
 
@@ -94,9 +94,9 @@ export const en: Messages = {
       infrastructure: "Infrastructure",
       mining: "Mining",
       insurance: "Insurance",
-      oilGas: "Oil & Gas",
+      oilGas: "Oil and gas",
       geohazards: "Geohazards",
-      structural: "Construction & buildings",
+      structural: "Construction and buildings",
     },
     capabilitiesTitle: "Services",
     capabilities: {
@@ -121,13 +121,13 @@ export const en: Messages = {
       line2: "",
     },
     copyright: "© {year} SAR Metrics. All rights reserved.",
-    footerTagline: "Satellite displacement measurement, accurate to the millimeter.",
+    footerTagline: "Satellite displacement measurement, with accuracy up to 1mm.",
   },
 
   cta: {
-    defaultTitle: "See what InSAR reveals on your site.",
+    defaultTitle: "See what InSAR measures on your site.",
     defaultBody:
-      "Tell us the asset or area. Together we will assess what displacement can be measured there.",
+      "Tell us the asset or area. We will assess what displacement can be measured there.",
     defaultLabel: "Contact us",
   },
 
@@ -136,7 +136,7 @@ export const en: Messages = {
       eyebrow: "Satellite InSAR monitoring",
       title: "Measure movement. Manage risk.",
       subtitle:
-        "SAR Metrics measures the displacement of ground, structures and infrastructure from orbit, accurate to the millimeter, day and night, in any weather. Our algorithms pick up the smallest changes before they turn into costly damage.",
+        "SAR Metrics measures the displacement of ground, structures and infrastructure from orbit. Accuracy is up to 1mm. Radar works day and night, in any weather. We report small changes before they become damage.",
       exploreDemo: "Explore demo",
       seeOffer: "See the offer",
       insarSolutions: "InSAR solutions",
@@ -149,24 +149,24 @@ export const en: Messages = {
     solutions: {
       eyebrow: "InSAR solutions",
       title:
-        "From single structures to entire regions: detect ground and infrastructure displacement early and prevent damage.",
+        "We measure ground and infrastructure displacement on a single structure or across a whole region. Continuous monitoring lets us quickly detect changes and prevent damage before it occurs.",
       readMore: "View solution",
     },
     capabilities: {
       eyebrow: "Capabilities",
-      title: "The accuracy of ground surveys. The coverage they cannot give you.",
+      title: "Ground-survey accuracy across a whole region.",
       items: {
         millimetricPrecision: {
-          title: "Millimeter accuracy",
-          body: "We measure ground and structural displacement along the satellite line of sight (LOS), with accuracy comparable to ground-based methods.",
+          title: "Accuracy up to 1mm",
+          body: "We measure ground and structural displacement along the satellite line of sight (LOS). Accuracy is up to 1mm along the line of sight, comparable to ground-based methods under suitable conditions.",
         },
         wideAreaCoverage: {
           title: "Wide-area coverage",
-          body: "One analysis covers a whole city, a mining basin or hundreds of kilometers of road and rail, with no equipment to set up in the field.",
+          body: "One analysis covers a whole city, a mining basin or hundreds of kilometers of road and rail. No equipment is set up in the field.",
         },
         allWeatherSar: {
           title: "24/7 measurement",
-          body: "Radar works day and night, through cloud and smoke. Data keeps coming whatever the weather or season.",
+          body: "Radar works day and night, through cloud and smoke. Data keeps coming in any weather or season.",
         },
         historicalArchive: {
           title: "History back to the 1990s",
@@ -181,21 +181,21 @@ export const en: Messages = {
       eyebrow: "About",
       title: "We measure what moves, so you can act in time.",
       subtitle:
-        "We are a team of radar engineers, geospatial specialists and software developers. We turn satellite radar data into an everyday working tool for the people responsible for the safety of assets and land.",
+        "We are a team of radar engineers, geospatial specialists and software developers. We convert satellite radar data into measurements that people responsible for assets and land use in daily work.",
     },
     valuesEyebrow: "Values",
     values: {
       measurementFirst: {
         title: "Measurement first",
-        body: "We rely on data, not assumptions. Every conclusion is backed by a signal we processed and verified ourselves.",
+        body: "We rely on data. Every conclusion is backed by a signal we processed and verified ourselves.",
       },
       operatorGrade: {
         title: "Built for practitioners",
-        body: "We build tools for geotechnical engineers, civil protection services and asset managers: the people who make decisions based on our data.",
+        body: "We build tools for geotechnical engineers, civil protection services and asset managers. They make decisions based on our data.",
       },
       openByDefault: {
         title: "Open by default",
-        body: "Standard data formats, documented APIs, reproducible processing. No black boxes.",
+        body: "We use standard data formats, documented APIs and reproducible processing. The processing steps are documented.",
       },
     },
     timelineEyebrow: "Timeline",
@@ -208,27 +208,27 @@ export const en: Messages = {
       ers: {
         year: "1992",
         title: "ERS-1 archive begins",
-        body: "The European Space Agency's ERS missions start the continuous SAR archive that still underpins historical InSAR analysis today.",
+        body: "The European Space Agency ERS missions start the continuous SAR archive that still supports historical InSAR analysis today.",
       },
       psinsar: {
         year: "2002",
         title: "PS-InSAR",
-        body: "Persistent scatterer techniques make it possible to build displacement time series with millimeter accuracy.",
+        body: "Persistent scatterer techniques make it possible to build displacement time series with accuracy up to 1mm.",
       },
       sentinel: {
         year: "2014",
         title: "Sentinel-1",
-        body: "Free, open, global SAR data every 6–12 days turns InSAR from a research tool into an operational service.",
+        body: "Free, open, global SAR data every 6 to 12 days makes InSAR an operational service.",
       },
       commercial: {
         year: "2020s",
         title: "Commercial SAR constellations",
-        body: "Commercial small satellites deliver high-resolution imagery often enough to make even daily monitoring of selected assets possible.",
+        body: "Commercial small satellites deliver high-resolution imagery often enough for daily monitoring of selected assets.",
       },
       founded: {
         year: "2026",
         title: "SAR Metrics founded",
-        body: "We bring four decades of SAR development into a monitoring system for industry and infrastructure.",
+        body: "We put four decades of SAR development into a monitoring system for industry and infrastructure.",
       },
       esaBic: {
         year: "2026",
@@ -236,7 +236,7 @@ export const en: Messages = {
         body: "SAR Metrics receives an ESA BIC Poland grant to develop and commercialize its technology.",
       },
     },
-    ctaTitle: "Let's talk about working together.",
+    ctaTitle: "Talk with us about working together.",
     ctaLabel: "Contact us",
   },
 
@@ -253,17 +253,17 @@ export const en: Messages = {
       industryLabel: "Industry",
       industryPlaceholder: "Select an industry",
       industries: {
-        infrastructure: "Infrastructure & rail",
+        infrastructure: "Infrastructure and rail",
         mining: "Mining",
         insurance: "Insurance",
-        oilGas: "Oil & Gas",
+        oilGas: "Oil and gas",
         geohazards: "Geohazards",
         structural: "Construction",
         other: "Other",
       },
       messageLabel: "What do you need to monitor?",
       submitIdle: "Send message",
-      submitSending: "Sending…",
+      submitSending: "Sending...",
       submitSuccess: "Thank you. We will be in touch shortly.",
       errorMessage: "Your message could not be sent. Please try again.",
     },
@@ -275,13 +275,13 @@ export const en: Messages = {
   technology: {
     hero: {
       eyebrow: "Technology",
-      title: "From radar image to millimeter measurement.",
+      title: "Radar images become measurements with accuracy up to 1mm.",
       subtitle:
-        "Our processing chain turns very large volumes of SAR data into reliable information on ground and structural displacement, ready for day-to-day monitoring.",
+        "Our processing chain converts large volumes of SAR data into measurements of ground and structural displacement for day-to-day monitoring.",
     },
     howItWorks: {
       eyebrow: "How it works",
-      title: "Four stages, from raw radar data to information you can base a decision on.",
+      title: "Four stages: raw radar data, then a measurement you can use in a decision.",
       steps: {
         acquisition: {
           title: "Data acquisition",
@@ -289,15 +289,15 @@ export const en: Messages = {
         },
         interferometry: {
           title: "Interferometry",
-          body: "We compare images of the same area taken at different times. The phase difference in the radar signal corresponds to a change in distance between the satellite and the ground, which is the displacement.",
+          body: "We compare images of the same area taken at different times. The phase difference in the radar signal corresponds to a change in distance between the satellite and the ground. That change is the displacement.",
         },
         persistentScatterers: {
           title: "Persistent scatterers",
-          body: "Across long series of images we find points that reflect the signal consistently, such as rooftops, structures, infrastructure and exposed rock, and build a displacement history for each one with millimeter accuracy.",
+          body: "Across long series of images we find points that reflect the signal consistently, such as rooftops, structures, infrastructure and exposed rock. We build a displacement history for each one with accuracy up to 1mm.",
         },
         analytics: {
-          title: "Analytics & alerts",
-          body: "We separate each time series into trend, seasonal variation and anomalies. Results go to the web platform, the API and alerts, so it is clear straight away where action is needed.",
+          title: "Analytics and alerts",
+          body: "We separate each time series into trend, seasonal variation and anomalies. Results go to the web platform, the API and alerts, so the team can see where action is needed.",
         },
       },
       footer: "The {glossary} explains the terms. See also {analytics} and {solutions}.",
@@ -323,8 +323,8 @@ export const en: Messages = {
           body: "Displacement reconstructed from archive data, back to the early 1990s.",
         },
         api: {
-          title: "API & data export",
-          body: "GeoJSON, raster and tabular outputs, plus a real-time alerting API.",
+          title: "API and data export",
+          body: "GeoJSON, raster and tabular outputs, plus an alerting API.",
         },
       },
       footer:
@@ -341,55 +341,55 @@ export const en: Messages = {
   offer: {
     hero: {
       eyebrow: "Infrastructure monitoring",
-      title: "See movement early. Spend only where it matters.",
+      title: "Measure displacement early and inspect the sections that move.",
       subtitle:
-        "Satellite InSAR measures ground and infrastructure displacement to the millimeter — day and night, through cloud — and shows where to act before a small shift becomes damage.",
+        "Satellite InSAR measures ground and infrastructure displacement with accuracy up to 1mm. Radar works day and night, through cloud. The maps show where to act before a small shift becomes damage.",
       primaryCta: "Check your site",
       secondaryCta: "Open the demo",
     },
     economics: {
-      eyebrow: "What you save",
-      title: "One incident costs more than years of monitoring.",
-      withoutLabel: "No monitoring — one incident",
+      eyebrow: "Cost comparison",
+      title: "A derailment or a mine stoppage costs millions. Monitoring starts at about $25 per km².",
+      withoutLabel: "No monitoring, one incident",
       withoutValue: "Millions",
       withoutUnit: "in losses",
       withoutBody:
-        "A derailment caused by track condition, or a stoppage at an open-pit mine, is counted in the millions: downtime, repairs, compensation and lost contracts.",
+        "A derailment caused by track condition, or a stoppage at an open-pit mine, costs millions. The total includes downtime, repairs, compensation and lost contracts.",
       withLabel: "SAR Metrics monitoring",
       withValue: "from $25",
       withUnit: "per km² at the low end",
       withBody:
-        "There is no single rate. It depends on the terrain, how often you measure, and the accuracy you need. At the low end it can be about $25 per square kilometre. Per square kilometre that is less than ground instruments or drones.",
-      pointsTitle: "Where the money is saved",
+        "There is no single rate. The price depends on the terrain, how often we measure, and the accuracy you need. At the low end it is about $25 per square kilometre. Per square kilometre that is less than ground instruments or drones.",
+      pointsTitle: "Where monitoring reduces cost",
       points: [
         {
-          title: "Incidents you do not have",
-          body: "Movement on a track bed, slope or embankment shows up before failure. The subscription is the cost of seeing that in time.",
+          title: "Incidents avoided",
+          body: "Movement on a track bed, slope or embankment shows up before failure. The subscription pays for that measurement.",
         },
         {
-          title: "Inspections you can skip",
-          body: "Crews and budget go to the sections that are actually moving, instead of covering the whole network on a fixed round.",
+          title: "Inspections limited to moving sections",
+          body: "Crews and budget go to the sections that are moving. The whole network does not need a fixed round.",
         },
         {
           title: "No survey kit on site",
           body: "Ground methods reach a similar accuracy on a point. InSAR covers the corridor from orbit, with nothing to install for the measurement itself.",
         },
       ],
-      note: "$25 per km² is the low end, not a price list. The quote moves with terrain, measurement frequency and the accuracy you need.",
+      note: "$25 per km² is the low end, not a price list. The quote changes with terrain, measurement frequency and the accuracy you need.",
     },
     proof: [
-      { value: "mm", label: "Accuracy comparable to ground methods" },
+      { value: "up to 1mm", label: "Accuracy along the line of sight" },
       { value: "24/7", label: "Works through cloud, smoke and darkness" },
       { value: "1990s", label: "History reconstructed from SAR archives" },
-      { value: "from $25", label: "Per km² at the low end. It still depends on terrain, frequency and accuracy." },
+      { value: "from $25", label: "Per km² at the low end. Price still depends on terrain, frequency and accuracy." },
     ],
     figures: {
       heroAlt: "Satellite above Earth for infrastructure monitoring",
       bridgeAlt: "Night view of a bridge with sparse displacement markers along the deck",
-      bridgeCaption: "Illustrative view: where a bridge deck is moving, marked along the structure.",
+      bridgeCaption: "Illustrative view of a bridge deck, with markers where the deck is moving.",
       usesAlt: "Road and railway corridor at night",
       costCaption:
-        "Ground instruments and drones are shown per kilometre of infrastructure. InSAR is shown from $25 per km², which is the low end. Per square kilometre that comes out lower than those methods. The actual price still depends on terrain, frequency and accuracy.",
+        "Ground instruments and drones are shown per kilometre of infrastructure. InSAR is shown from $25 per km², which is the low end. Per square kilometre that is lower than those methods. The price still depends on terrain, frequency and accuracy.",
     },
     comparison: {
       areaLabel: "Area covered",
@@ -400,82 +400,83 @@ export const en: Messages = {
       groundCost: "$5,000 / km",
       dronesCost: "$20,625 / km",
       insarCost: "from $25 / km²",
+      insarImageAlt: "Satellite over dark terrain scanning an area, with a colourful map of InSAR displacement measurements",
     },
     explain: {
       eyebrow: "The service",
       isTitle: "What it is",
       isBody:
-        "InSAR measures motion from orbit. Radar satellites image the same area again and again, and the comparison shows how far the ground or a structure has moved — to the millimeter. Radar works day and night, through cloud and smoke, and the archives can reconstruct that history back to the early 1990s.",
+        "InSAR measures motion from orbit. Radar satellites image the same area again and again, and the comparison shows how far the ground or a structure has moved, with accuracy up to 1mm. Radar works day and night, through cloud and smoke. The archives reconstruct that history back to the early 1990s.",
       forTitle: "What you use it for",
       forBody:
-        "It shows where ground and infrastructure are moving, across wide areas, without a site visit. It points to the sections and assets that need a response, so inspections and budget land where they are actually needed.",
+        "SAR Metrics shows where ground and infrastructure are moving, across wide areas, without a site visit. The maps name the sections and assets that need a response, so inspections and budget go where they are needed.",
     },
     benefits: {
       eyebrow: "What you get",
-      title: "A warning, a priority list, and a record.",
+      title: "What the monitoring delivers.",
       items: [
         {
           title: "Early alerts",
-          body: "Notice unusual displacement while there is still time to act.",
+          body: "You see unusual displacement while there is still time to act.",
         },
         {
           title: "Damage prevented",
-          body: "Respond before a crack, a settlement or a slope failure becomes a repair.",
+          body: "You respond before a crack, a settlement or a slope failure becomes a repair.",
         },
         {
-          title: "A view of what comes next",
-          body: "Trends from the archive show whether movement is steady, slowing or accelerating.",
+          title: "Trend from the archive",
+          body: "Archive trends show whether movement is steady, slowing or accelerating.",
         },
         {
-          title: "Damage found",
-          body: "See which assets and sections are already behaving differently from the rest.",
+          title: "Assets that differ from the rest",
+          body: "You see which assets and sections move differently from the rest.",
         },
         {
-          title: "A first place to look",
-          body: "Recommendations on what to inspect, and in which order.",
+          title: "Inspection order",
+          body: "The report lists what to inspect, and in which order.",
         },
         {
           title: "Evidence",
-          body: "An independent measurement you can use in claims, disputes and warranty discussions.",
+          body: "An independent measurement for claims, disputes and warranty discussions.",
         },
       ],
     },
     platform: {
-      title: "All of it in one web platform.",
+      title: "Maps, time series and alerts on one web platform.",
       body: "You follow the monitored area online, with up to several measurements a month. Maps, time series and alerts stay in one place.",
       link: "How the processing works",
     },
     uses: {
       eyebrow: "Infrastructure",
-      title: "The network, watched before it fails.",
+      title: "Displacement along roads, rail and other assets.",
       items: [
         {
-          title: "Catch damage early",
-          body: "For an owner, developer or contractor standing behind a road, a railway, a bridge or another asset. The data shows where a problem starts, and when.",
+          title: "Early damage on an asset",
+          body: "For an owner, developer or contractor responsible for a road, a railway, a bridge or another asset. The data shows where a problem starts, and when.",
         },
         {
           title: "Dams, slopes and embankments",
           body: "Movement that would become a failure shows up while there is still time to act.",
         },
         {
-          title: "Corridors, not single points",
-          body: "Continuous oversight of change along roads, rail and other linear infrastructure, and across large sites.",
+          title: "Whole corridors",
+          body: "We measure change along roads, rail and other linear infrastructure, and across large sites.",
         },
         {
           title: "Keep the asset open",
-          body: "Ground and structure movement that would otherwise close a line, a bridge or a site.",
+          body: "We measure ground and structure movement that would otherwise close a line, a bridge or a site.",
         },
       ],
     },
     sectors: {
       eyebrow: "Who it is for",
-      title: "The same measurement. A report written for your decision.",
+      title: "The same measurement, with a report written for each industry.",
       intro:
-        "Processing stays equally rigorous. What changes is the monitoring design, the deliverables and the language of the report.",
+        "Processing stays the same. The monitoring design, the deliverables and the language of the report change with the industry.",
       items: {
         critical: {
           title: "Critical infrastructure",
-          body: "Clearer inspection priorities and fewer stoppages.",
+          body: "Inspection priorities ranked by measured displacement, with fewer unplanned stoppages.",
         },
         energy: {
           title: "Energy networks",
@@ -483,11 +484,11 @@ export const en: Messages = {
         },
         roads: {
           title: "Roads, motorways and bridges",
-          body: "Sections with unusual trends, and maintenance spent where it counts.",
+          body: "Sections with unusual trends, and maintenance spent where the measurements show movement.",
         },
         rail: {
           title: "Rail",
-          body: "Stability of track beds, embankments and slopes — fewer delays.",
+          body: "Stability of track beds, embankments and slopes, measured along the line.",
         },
         construction: {
           title: "Construction and investment",
@@ -495,7 +496,7 @@ export const en: Messages = {
         },
         generation: {
           title: "Power generation",
-          body: "Plants, solar farms and wind farms.",
+          body: "Ground displacement at plants, solar farms and wind farms.",
         },
         fuels: {
           title: "Fuels and commodity transport",
@@ -507,27 +508,27 @@ export const en: Messages = {
         },
         insurance: {
           title: "Insurance",
-          body: "Earlier sight of damage risk across a portfolio.",
+          body: "Measured ground-motion risk across a portfolio, before a claim is filed.",
         },
       },
     },
     faqEyebrow: "FAQ",
-    faqTitle: "Questions buyers ask first",
-    ctaTitle: "We will show you what InSAR reveals on your ground.",
+    faqTitle: "Questions about cost and accuracy",
+    ctaTitle: "See which displacements InSAR can measure on your site.",
     ctaBody:
-      "Point us at an asset or a region. Together we will assess which displacements can be measured there.",
+      "Name an asset or a region. We will assess which displacements can be measured there.",
     ctaLabel: "Start with your site",
   },
 
   solutions: {
     hero: {
       eyebrow: "InSAR solutions",
-      title: "InSAR monitoring built for your industry.",
+      title: "InSAR monitoring for six industries.",
       subtitle:
-        "From a single asset to a whole network or region: monitoring services based on satellite radar and designed around specific risks.",
+        "Satellite radar measures displacement on a single asset, a network, or a region. Each service below lists the assets, the measurements and the reports for that industry.",
     },
     intro:
-      "Each solution below reflects how that industry manages risk in practice. For a broader overview, see {insarSolutions} and {insarAnalytics}.",
+      "For a broader overview, see {insarSolutions} and {insarAnalytics}.",
     introLinks: {
       insarSolutions: "InSAR solutions",
       insarAnalytics: "InSAR analytics",
@@ -538,13 +539,13 @@ export const en: Messages = {
   solutionDetail: {
     eyebrow: "Solution",
     challenge: "Challenge",
-    approach: "Our approach",
+    approach: "How we measure",
     outcome: "Outcome",
     includes: "What the service covers.",
     deliverablesEyebrow: "Deliverables",
     deliverables: "What you receive.",
     useCasesEyebrow: "Use cases",
-    useCases: "Who uses it, and why.",
+    useCases: "Who uses it.",
     otherSolutionsEyebrow: "Other solutions",
     open: "View",
     notFound: "Solution not found",
@@ -554,53 +555,53 @@ export const en: Messages = {
   offerings: {
     infrastructure: {
       title: "Infrastructure",
-      tagline: "Monitoring roads, bridges, railways and dams, from design to maintenance",
+      tagline: "We measure roads, bridges, railways and dams during design and maintenance.",
       description:
-        "Millimeter-level displacement measurement of highways, bridges, track beds, embankments, dams and pipelines at every stage of an asset's life. We show which sections need attention before a failure occurs.",
+        "We measure millimeter-scale displacement of highways, bridges, track beds, embankments, dams and pipelines throughout the asset's service life. The maps show which sections need attention before a failure.",
     },
     mining: {
       title: "Mining",
-      tagline: "Early warning of ground, slope and tailings facility deformation",
+      tagline: "We measure ground, slope and tailings facility deformation and set alert thresholds.",
       description:
-        "Continuous monitoring of pit slopes, waste dumps, tailings dams and subsidence above underground workings, with alert thresholds set individually for each asset.",
+        "We monitor pit slopes, waste dumps, tailings dams and subsidence above underground workings. Alert thresholds are set for each asset.",
     },
     insurance: {
       title: "Insurance",
-      tagline: "Independent ground-motion data for underwriting and claims",
+      tagline: "We provide independent ground-motion data for underwriting and claims.",
       description:
-        "InSAR analysis for whole portfolios and individual sites: subsidence, landslides and building movement. Supports underwriting, exposure review and claims verification.",
+        "InSAR analysis covers whole portfolios and individual sites. It measures subsidence, landslides and building movement for underwriting, exposure review and claims verification.",
     },
     "oil-gas": {
-      title: "Oil & Gas",
-      tagline: "Monitoring surface displacement above oil and gas reservoirs",
+      title: "Oil and gas",
+      tagline: "We measure surface displacement above oil and gas reservoirs.",
       description:
-        "Reservoir compaction and uplift, CO₂ storage integrity, and ground response around wells and facilities, measured regularly and consistently anywhere in the world.",
+        "We measure reservoir compaction and uplift, CO₂ storage integrity, and ground movement around wells and facilities. The same method is used at every site.",
     },
     geohazards: {
       title: "Geohazards",
-      tagline: "Detecting landslides and subsidence across large areas",
+      tagline: "We detect landslides and subsidence across large areas.",
       description:
-        "Wide-area InSAR screening shows active landslides, subsidence and tectonic motion across entire regions, long before the changes are visible on the ground.",
+        "Wide-area InSAR screening shows active landslides, subsidence and tectonic motion across whole regions, before the changes are visible on the ground.",
     },
     structural: {
-      title: "Construction & buildings",
+      title: "Construction and buildings",
       tagline:
-        "Monitoring buildings and project surroundings before, during and after construction",
+        "We measure buildings and nearby ground before, during and after construction.",
       description:
-        "Displacement history building by building, from a single façade to a whole district, using archive and current data. For developers, contractors and property managers.",
+        "We produce a displacement history for each building, covering a single façade or a whole district, using archive and current data. Developers, contractors and property managers use that record.",
     },
   },
 
   solutionPages: {
     geohazards: {
       intro:
-        "From mountain terrain to the coast, landslides and subsidence rarely give clear warning. SAR Metrics turns decades of radar archives into a continuously updated picture of where the ground is moving, so action can be taken before a disaster.",
+        "Landslides and subsidence can start without a visible warning, in mountain terrain and on the coast. SAR Metrics converts decades of radar archives into an updated map of where the ground is moving. Civil protection teams use that map before a disaster.",
       challenge:
-        "Landslides, subsidence and tectonic motion threaten people and infrastructure across large areas that are hard to cover with ground surveys.",
+        "Landslides, subsidence and tectonic motion threaten people and infrastructure across large areas that ground surveys cannot cover.",
       approach:
         "Wide-area InSAR screening identifies areas of active deformation at regional scale. Where we detect movement, we add higher-resolution imagery for denser measurement.",
       outcome:
-        "Civil protection authorities and insurers get an up-to-date, prioritized picture of where the ground is moving and how fast.",
+        "Civil protection authorities and insurers receive a current map of where the ground is moving and how fast, ranked by priority.",
       features: [
         {
           title: "Regional screening",
@@ -612,7 +613,7 @@ export const en: Messages = {
         },
         {
           title: "Alert thresholds",
-          body: "Velocity and acceleration alerts set individually for each site.",
+          body: "Velocity and acceleration alerts set for each site.",
         },
       ],
       metrics: [
@@ -624,32 +625,32 @@ export const en: Messages = {
         "Regional displacement velocity maps in GIS formats",
         "A prioritized inventory of active deformation areas",
         "Time series for individual sites and acceleration alerts",
-        "Quarterly reports with expert interpretation",
+        "Quarterly reports with interpretation of the measurements",
       ],
       useCases: [
         {
           title: "Civil protection",
-          body: "Prioritize field inspections and plan evacuation at regional scale.",
+          body: "Civil protection teams rank field inspections and plan evacuation at regional scale.",
         },
         {
           title: "Road and rail authorities",
-          body: "Screen road and rail corridors for unstable slopes before they interrupt traffic.",
+          body: "Road and rail authorities screen corridors for unstable slopes before they interrupt traffic.",
         },
         {
-          title: "Insurers & reinsurers",
-          body: "Assess portfolio exposure to subsidence and landslide risk.",
+          title: "Insurers and reinsurers",
+          body: "Insurers and reinsurers assess portfolio exposure to subsidence and landslide risk.",
         },
       ],
     },
     mining: {
       intro:
-        "Everything at a mine moves: pit slopes, waste dumps, tailings facilities and the ground above underground workings. The question is how fast, and what it means. SAR Metrics combines satellite data, ground-based radar and in-situ sensor data into one geotechnical picture.",
+        "Pit slopes, waste dumps, tailings facilities and the ground above underground workings move at a mine. SAR Metrics combines satellite data, ground-based radar and in-situ sensor data into one geotechnical record that shows how fast each monitored asset is moving.",
       challenge:
-        "Pit slopes, tailings dams and waste dumps can lose stability without clear warning, with catastrophic consequences for people and the environment.",
+        "Pit slopes, tailings dams and waste dumps can lose stability without a visible warning. Failure puts people and the environment at risk.",
       approach:
-        "Continuous satellite SAR monitoring, supplemented with ground-based radar data, provides displacement time series for individual benches and tailings cells in near real time.",
+        "Satellite SAR monitoring, supplemented with ground-based radar, produces displacement time series for individual benches and tailings cells. Updates arrive as new images are processed.",
       outcome:
-        "Mine geotechnical teams receive early-warning indicators every day, measured against stability thresholds set for each asset.",
+        "Mine geotechnical teams receive displacement measurements and alerts against stability thresholds set for each asset.",
       features: [
         {
           title: "Pit slope stability",
@@ -666,8 +667,8 @@ export const en: Messages = {
       ],
       metrics: [
         { value: "Weekly", label: "Data updates for critical assets" },
-        { value: "1 mm", label: "Per-point precision after stacking" },
-        { value: "GISTM", label: "Aligned with the tailings standard" },
+        { value: "up to 1mm", label: "Per-point precision after stacking" },
+        { value: "GISTM", label: "Reporting against GISTM requirements" },
       ],
       deliverables: [
         "Deformation maps for pit benches and tailings cells",
@@ -678,27 +679,27 @@ export const en: Messages = {
       useCases: [
         {
           title: "Geotechnical engineering",
-          body: "Validate slope stability models against continuous measurements covering the whole site.",
+          body: "Geotechnical engineers compare slope stability models with continuous measurements covering the whole site.",
         },
         {
           title: "Tailings management",
-          body: "Demonstrate dam safety to regulators and local communities, in line with GISTM.",
+          body: "Tailings managers report dam movement to regulators and local communities, in line with GISTM.",
         },
         {
           title: "Closed and legacy sites",
-          body: "Measure residual subsidence many years after operations end.",
+          body: "Site owners measure residual subsidence many years after operations end.",
         },
       ],
     },
     insurance: {
       intro:
-        "An insurer needs independent data that works for a single claim and for a whole portfolio. SAR Metrics uses satellite radar to measure ground and building displacement across portfolios, disaster-affected areas and disputed sites.",
+        "An insurer needs independent data for a single claim and for a whole portfolio. SAR Metrics uses satellite radar to measure ground and building displacement across portfolios, disaster-affected areas and disputed sites.",
       challenge:
-        "Underwriters and claims adjusters often make high-value decisions based on incomplete, inconsistent or late information from the field.",
+        "Underwriters and claims adjusters decide on high-value cases with field reports that are incomplete, inconsistent or late.",
       approach:
-        "Wide-area InSAR screening shows where exposure is elevated within a portfolio. Site-level analysis then reconstructs the displacement history before, during and after an event.",
+        "Wide-area InSAR screening shows where exposure is elevated in a portfolio. Site-level analysis reconstructs the displacement history before, during and after an event.",
       outcome:
-        "Insurance teams gain reliable displacement data for underwriting, accumulation control, claims verification and expert opinions.",
+        "Insurance teams receive displacement data for underwriting, accumulation control, claims verification and expert opinions.",
       features: [
         {
           title: "Portfolio screening",
@@ -721,33 +722,33 @@ export const en: Messages = {
       deliverables: [
         "Portfolio exposure maps with priority areas marked",
         "Displacement time series for properties and infrastructure corridors",
-        "Pre- and post-event displacement reconstructions for claims handling",
-        "Expert opinions supporting underwriting and loss assessment",
+        "Pre-event and post-event displacement reconstructions for claims handling",
+        "Expert opinions for underwriting and loss assessment",
       ],
       useCases: [
         {
           title: "Underwriting",
-          body: "Check new risks for subsidence, slope instability and long-term deformation.",
+          body: "Underwriters check new risks for subsidence, slope instability and long-term deformation.",
         },
         {
-          title: "Claims & loss adjusting",
-          body: "Verify whether measured displacement matches the timing and nature of the reported loss.",
+          title: "Claims and loss adjusting",
+          body: "Adjusters check whether measured displacement matches the timing and nature of the reported loss.",
         },
         {
           title: "Portfolio management",
-          body: "Find accumulations of ground-motion exposure across regions, sectors and asset classes.",
+          body: "Portfolio managers find accumulations of ground-motion exposure across regions, sectors and asset classes.",
         },
       ],
     },
     infrastructure: {
       intro:
-        "Infrastructure moves throughout its service life: it settles under load, responds to nearby works and ages. SAR Metrics provides a continuous displacement record that lets you compare design assumptions with how the asset actually behaves.",
+        "Infrastructure moves throughout its service life. It settles under load, responds to nearby works and ages. SAR Metrics provides a continuous displacement record that lets you compare design assumptions with the actual behavior of the monitored structure.",
       challenge:
-        "Dams, bridges, tunnels, embankments and track beds deteriorate unnoticed. Visual inspection alone will not catch the millimeter-scale changes that precede serious damage.",
+        "Dams, bridges, tunnels, embankments and track beds deteriorate without a visible sign. Visual inspection alone misses the millimeter-scale changes that precede serious damage.",
       approach:
-        "InSAR monitoring covers the whole asset lifecycle in one continuous record: a baseline before construction, control during works and surveillance in operation.",
+        "InSAR monitoring covers the whole asset lifecycle in one continuous record: a baseline before construction, control during works and measurement in operation.",
       outcome:
-        "Owners and operators reduce investment risk and extend asset life because they plan maintenance from measurements. Inspections and budget go where they are actually needed.",
+        "Owners and operators plan maintenance from measurements. Inspections are carried out where measurements show displacement, and budget goes where it is actually needed.",
       features: [
         {
           title: "Pre-construction baseline",
@@ -755,11 +756,11 @@ export const en: Messages = {
         },
         {
           title: "Construction monitoring",
-          body: "Displacement caused by the works, tracked in real time.",
+          body: "Displacement caused by the works, tracked as the works proceed.",
         },
         {
           title: "Operational monitoring",
-          body: "Continuous surveillance throughout the asset's service life.",
+          body: "Repeated measurement throughout the asset's service life.",
         },
       ],
       metrics: [
@@ -776,39 +777,39 @@ export const en: Messages = {
       useCases: [
         {
           title: "Railway lines",
-          body: "Stability of track beds, embankments and slopes along the whole line, for fewer speed restrictions and delays.",
+          body: "Rail operators measure track beds, embankments and slopes along the whole line.",
         },
         {
-          title: "Roads & highways",
-          body: "Identify sections with unusual displacement trends and plan maintenance rationally.",
+          title: "Roads and highways",
+          body: "Road operators identify sections with unusual displacement trends and plan maintenance from those measurements.",
         },
         {
-          title: "Bridges & viaducts",
-          body: "A displacement record for each pier, set against traffic load and season.",
+          title: "Bridges and viaducts",
+          body: "Bridge owners keep a displacement record for each pier, set against traffic load and season.",
         },
         {
-          title: "Dams & reservoirs",
-          body: "Detect movement of the crest and abutments along the whole structure.",
+          title: "Dams and reservoirs",
+          body: "Dam operators detect movement of the crest and abutments along the whole structure.",
         },
         {
-          title: "Tunnels & metro",
-          body: "Surface response to underground works and TBM advance.",
+          title: "Tunnels and metro",
+          body: "Tunnel operators measure surface response to underground works and TBM advance.",
         },
         {
           title: "Power networks",
-          body: "Ground settlement around substations, pylons and foundations.",
+          body: "Network operators measure ground settlement around substations, pylons and foundations.",
         },
       ],
     },
     "oil-gas": {
       intro:
-        "Reservoir production, well condition and storage integrity all leave a trace on the ground surface. SAR Metrics reads that signal above producing fields, abandoned wells and CO₂ storage sites worldwide.",
+        "Reservoir production, well condition and storage integrity change the ground surface. SAR Metrics measures that displacement above producing fields, abandoned wells and CO₂ storage sites.",
       challenge:
-        "Production and injection cause surface displacement that carries information about reservoir compaction, well condition and storage behavior.",
+        "Production and injection cause surface displacement. That displacement records reservoir compaction, well condition and storage behavior.",
       approach:
         "Regular InSAR measurement over fields and storage sites produces subsidence and uplift maps tied to production cycles.",
       outcome:
-        "Reservoir teams compare surface displacement with downhole data to optimize production and demonstrate CO₂ storage integrity.",
+        "Reservoir teams compare surface displacement with downhole data to plan production and report CO₂ storage integrity.",
       features: [
         {
           title: "Reservoir surveillance",
@@ -820,13 +821,13 @@ export const en: Messages = {
         },
         {
           title: "Permit compliance",
-          body: "Independent data for regulators and stakeholders.",
+          body: "Independent displacement data for regulators.",
         },
       ],
       metrics: [
-        { value: "1 mm", label: "Detectable uplift above a storage site" },
+        { value: "up to 1mm", label: "Detectable uplift above a storage site" },
         { value: "Monthly", label: "Standard measurement frequency" },
-        { value: "Global", label: "Coverage from a single platform" },
+        { value: "Worldwide", label: "Sites measured from orbit" },
       ],
       deliverables: [
         "Field-wide subsidence and uplift maps",
@@ -837,27 +838,27 @@ export const en: Messages = {
       useCases: [
         {
           title: "Producing fields",
-          body: "Relate compaction to production rate and reservoir pressure.",
+          body: "Reservoir teams relate compaction to production rate and reservoir pressure.",
         },
         {
-          title: "CCS & storage",
-          body: "Independently verify that injected CO₂ stays in the storage site.",
+          title: "CCS and storage",
+          body: "Storage operators check that injected CO₂ stays in the storage site.",
         },
         {
           title: "Abandoned wells",
-          body: "Screen large groups of inactive wells for surface anomalies.",
+          body: "Operators screen large groups of inactive wells for surface anomalies.",
         },
       ],
     },
     structural: {
       intro:
-        "Every façade that reflects a radar signal is a potential measurement point. SAR Metrics turns the built environment into a deformation map, building by building, with history going back to the early 1990s. That shows how the ground and neighboring structures behaved before a project and how they respond to construction.",
+        "Every façade that reflects a radar signal is a measurement point. SAR Metrics maps deformation building by building, with history back to the early 1990s. The record shows how the ground and neighboring structures moved before a project and how they respond to construction.",
       challenge:
         "Buildings settle, tilt and crack because of deep excavations nearby, changes in groundwater level and old foundations. Without pre-construction data it is hard to establish cause and liability.",
       approach:
-        "Persistent scatterer InSAR (PS-InSAR) turns façades and roofs into measurement points. SAR archives provide the baseline before the project, and current imagery provides control during and after the works.",
+        "Persistent scatterer InSAR (PS-InSAR) uses façades and roofs as measurement points. SAR archives provide the baseline before the project. Current imagery provides control during and after the works.",
       outcome:
-        "Developers, contractors, property managers, city authorities and forensic engineers get the displacement history of any building on demand.",
+        "Developers, contractors, property managers, city authorities and forensic engineers receive the displacement history of a building when they request it.",
       features: [
         {
           title: "Building by building",
@@ -885,16 +886,16 @@ export const en: Messages = {
       ],
       useCases: [
         {
-          title: "Developers & contractors",
-          body: "Document the condition of the ground and neighboring buildings before construction, during it and through the warranty period.",
+          title: "Developers and contractors",
+          body: "Developers and contractors document the condition of the ground and neighboring buildings before construction, during it and through the warranty period.",
         },
         {
-          title: "Property owners & managers",
-          body: "Spot tilt and settlement early, before they threaten the structure.",
+          title: "Property owners and managers",
+          body: "Owners and managers measure tilt and settlement before they threaten the structure.",
         },
         {
           title: "Forensic engineering",
-          body: "Reconstruct a building's displacement history around the event that caused damage.",
+          body: "Forensic engineers reconstruct a building's displacement history around the event that caused damage.",
         },
       ],
     },
@@ -904,7 +905,7 @@ export const en: Messages = {
     insarAnalytics: {
       hero: {
         eyebrow: "InSAR analytics",
-        title: "InSAR analytics: from measurement to decision.",
+        title: "InSAR analytics: measurement used in a decision.",
         subtitle:
           "Displacement maps, time series and alerts for the teams responsible for the safety of assets and land.",
       },
@@ -914,21 +915,21 @@ export const en: Messages = {
           paragraphs: [
             "InSAR analytics is the processing of satellite radar measurements into displacement maps, trends and alerts. It shows where ground and structures are moving, how fast, and whether the movement is accelerating.",
             "Critical assets move slowly for a long time, until they fail. Subsidence, slope creep and structural settlement usually go unnoticed until the next inspection or until damage appears.",
-            "InSAR analytics provides a continuous measurement layer over large areas, without installing sensors on every kilometer. Inspections and budget can be directed to where they are actually needed.",
+            "InSAR analytics provides continuous measurement over large areas, without installing sensors on every kilometer. Inspections and budget can be directed to where they are needed.",
           ],
         },
         howWeDeliver: {
           title: "How the results are produced",
           paragraphs: [
-            "We stack series of SAR images, form interferograms, select persistent scatterers and convert the change in signal phase into displacement along the satellite line of sight, accurate to the millimeter.",
-            "Our algorithms then separate trend, seasonality and anomalies. The results, which are maps, point histories and alerts, are available on the web platform and by API. The full process is described on the Technology page.",
+            "We stack series of SAR images, form interferograms, select persistent scatterers and convert the change in signal phase into displacement along the satellite line of sight, with accuracy up to 1mm.",
+            "Our algorithms then separate trend, seasonality and anomalies. The results are maps, point histories and alerts. They are available on the web platform and by API. The full process is described on the Technology page.",
           ],
         },
         whatYouReceive: {
           title: "What you receive",
           paragraphs: [
             "A regional baseline for screening, site-level monitoring of priority assets, historical analysis from archives, and data in the formats your engineers use every day.",
-            "Results are prepared for the work of geotechnical engineers, asset managers and risk teams: early warning of unusual displacement, trends that indicate what to expect, and recommendations on what to check first and where.",
+            "Results are prepared for geotechnical engineers, asset managers and risk teams. They include early warning of unusual displacement, trends that indicate what to expect, and recommendations on what to check first and where.",
           ],
         },
       },
@@ -949,15 +950,15 @@ export const en: Messages = {
     insarSolutions: {
       hero: {
         eyebrow: "InSAR solutions",
-        title: "InSAR solutions built around how each industry manages risk.",
+        title: "InSAR monitoring for each industry.",
         subtitle:
-          "One radar technology, six services designed for the decisions your teams make every day.",
+          "One radar method and six services. Each service lists the measurements and reports that industry uses.",
       },
       whyDedicated: {
         title: "Why industry-specific solutions",
         paragraphs: [
-          "A general-purpose displacement map rarely answers an industry's specific questions. An infrastructure operator wants to see the asset across its whole lifecycle, a mine needs alert thresholds, a contractor needs a pre-construction baseline, an insurer needs independent evidence, and a reservoir operator needs field-scale trends.",
-          "That is why SAR Metrics offers InSAR analytics as industry solutions: the processing is always equally rigorous, while the monitoring design, the deliverables and the language of the reports change. The technical basis is described on the {insarAnalytics} and {technology} pages.",
+          "A general-purpose displacement map does not answer every industry question. An infrastructure operator needs the asset across its whole lifecycle. A mine needs alert thresholds. A contractor needs a pre-construction baseline. An insurer needs independent evidence. A reservoir operator needs field-scale trends.",
+          "SAR Metrics offers InSAR analytics as industry solutions. The processing stays the same. The monitoring design, the deliverables and the language of the reports change. The technical basis is described on the {insarAnalytics} and {technology} pages.",
         ],
         links: {
           insarAnalytics: "InSAR analytics",
@@ -965,13 +966,13 @@ export const en: Messages = {
         },
       },
       footer:
-        "Prefer to start from what the technology can do? See {allSolutions}, or find out how {spaceMonitoring} covers both entire regions and single buildings.",
+        "See {allSolutions}, or read how {spaceMonitoring} covers entire regions and single buildings.",
       footerLinks: {
         allSolutions: "all solutions",
         spaceMonitoring: "space monitoring",
       },
       faqTitle: "InSAR solutions: questions and answers",
-      ctaTitle: "Let's design InSAR monitoring for your assets.",
+      ctaTitle: "Tell us which assets you need to monitor.",
       ctaLabel: "Contact us",
       open: "View",
     },
@@ -980,13 +981,13 @@ export const en: Messages = {
         eyebrow: "Space monitoring",
         title: "Space monitoring: displacement seen from orbit.",
         subtitle:
-          "SAR radar satellites observe assets and entire regions day and night, even through cloud. InSAR analytics turns that imagery into ground displacement data ready for everyday use.",
+          "SAR radar satellites observe assets and entire regions day and night, even through cloud. InSAR analytics converts that imagery into ground displacement data for everyday use.",
       },
       whyFromSpace: {
         title: "Why monitor from orbit",
         paragraphs: [
-          "Ground survey networks are accurate, but they cover single points and are costly to maintain. Optical satellites provide context but fail under cloud and at night. SAR radar monitoring fills that gap: regular passes, independence from weather, and coverage from a single façade to a whole region.",
-          "SAR Metrics runs the whole process as a service, from the imagery acquisition plan through InSAR processing and analytics to delivery of results. Engineering and risk teams receive information they can act on. Read more on the {insarAnalytics} and {insarSolutions} pages.",
+          "Ground survey networks are accurate, but they cover single points and are costly to maintain. Optical satellites provide context but fail under cloud and at night. SAR radar monitoring uses regular passes, works in any weather, and covers a single façade or a whole region.",
+          "SAR Metrics runs the whole process as a service. That includes the imagery acquisition plan, InSAR processing, analytics and delivery of results. Engineering and risk teams receive information they can act on. Read more on the {insarAnalytics} and {insarSolutions} pages.",
         ],
         links: {
           insarAnalytics: "InSAR analytics",
@@ -998,7 +999,7 @@ export const en: Messages = {
         items: {
           wideArea: {
             title: "Wide-area screening",
-            body: "Displacement maps for transport corridors, basins and cities show which places need attention before any sensors have to be installed. A good starting point for network operators, geohazard programs and portfolio risk assessment.",
+            body: "Displacement maps for transport corridors, basins and cities show which places need attention before any sensors have to be installed. This is a starting point for network operators, geohazard programs and portfolio risk assessment.",
           },
           focused: {
             title: "Site-level asset monitoring",
@@ -1011,10 +1012,10 @@ export const en: Messages = {
         },
       },
       fromOrbitToAction: {
-        title: "From orbit to decision",
+        title: "Orbit measurements used in a decision",
         paragraphs: [
-          "Space monitoring is only valuable when the results reach the people who make decisions. So we deliver them as GeoJSON files, rasters and tables, on the web platform and through an alerting API, and we define the area of interest (AOI) around how your organization runs inspections and escalates risk.",
-          "The simplest way to start is with a pilot area: review the history from the archives, then move to regular monitoring. Explore {technology}, read the {glossary}, or {contact}.",
+          "Space monitoring is useful when the results reach the people who make decisions. We deliver them as GeoJSON files, rasters and tables, on the web platform and through an alerting API. We define the area of interest (AOI) around how your organization runs inspections and escalates risk.",
+          "The simplest way to start is with a pilot area. Review the history from the archives, then move to regular monitoring. Explore {technology}, read the {glossary}, or {contact}.",
         ],
         links: {
           technology: "our processing chain",
@@ -1023,8 +1024,8 @@ export const en: Messages = {
         },
       },
       faqTitle: "Space monitoring: questions and answers",
-      ctaTitle: "Bring your assets under space monitoring.",
-      ctaBody: "Tell us the region or asset. We will show what SAR and InSAR data already reveal.",
+      ctaTitle: "Put your assets under space monitoring.",
+      ctaBody: "Tell us the region or asset. We will show what SAR and InSAR data measure.",
       ctaLabel: "Book a presentation",
     },
   },
@@ -1051,7 +1052,7 @@ export const en: Messages = {
       },
       insarSolutions: {
         title: "InSAR solutions",
-        body: "Monitoring services based on satellite radar, built around each industry's needs.",
+        body: "Satellite radar monitoring, with measurements and reports listed for each industry.",
       },
       spaceMonitoring: {
         title: "Space monitoring",
@@ -1059,7 +1060,7 @@ export const en: Messages = {
       },
       technology: {
         title: "Technology",
-        body: "Four stages, from SAR data acquisition to analytics and alerts.",
+        body: "Four stages: SAR data acquisition, then analytics and alerts.",
       },
     },
     ctaTitle: "Still have questions?",
@@ -1087,7 +1088,7 @@ export const en: Messages = {
       insar: {
         term: "InSAR",
         shortDefinition:
-          "Interferometric Synthetic Aperture Radar: a satellite technique that measures the displacement of ground and structures with millimeter accuracy.",
+          "Interferometric Synthetic Aperture Radar: a satellite technique that measures the displacement of ground and structures with accuracy up to 1mm.",
         body: [
           "InSAR (Interferometric Synthetic Aperture Radar) compares radar images of the same place taken at different times. Small changes in the phase of the radar signal correspond to surface displacement along the satellite line of sight.",
           "Unlike optical imagery, InSAR works through cloud and smoke and at night, because SAR is an active microwave sensor. That makes it the basis for continuous space monitoring of infrastructure, mines, reservoirs and geohazards.",
@@ -1097,11 +1098,11 @@ export const en: Messages = {
       "ps-insar": {
         term: "PS-InSAR",
         shortDefinition:
-          "Persistent Scatterer InSAR: a method that tracks points which reflect the radar signal consistently across long series of images and measures their displacement to the millimeter.",
+          "Persistent Scatterer InSAR: a method that tracks points which reflect the radar signal consistently across long series of images and measures their displacement with accuracy up to 1mm.",
         body: [
           "PS-InSAR (Persistent Scatterer InSAR) uses points that stay coherent across many consecutive satellite passes: rooftops, bridges, rail tracks, rock outcrops and other natural and engineered features.",
           "Long time series for those points reveal slow deformation trends, seasonal cycles and anomalies that would be lost in averaged regional results.",
-          "SAR Metrics applies PS-InSAR processing where an asset needs a dense network of points and a millimeter-level displacement history, then adds analytics and alerts on top.",
+          "SAR Metrics applies PS-InSAR processing where an asset needs a dense network of points and a displacement history with accuracy up to 1mm, then adds analytics and alerts.",
         ],
       },
       sar: {
@@ -1121,7 +1122,7 @@ export const en: Messages = {
         body: [
           "Radar interferometry forms an interferogram from two complex SAR images of the same area. The phase difference carries information about the change in distance between the satellite and the ground.",
           "After accounting for orbit geometry, topography and atmospheric effects, the remaining phase change is interpreted as displacement of the ground or a structure.",
-          "Interferometry is the key step between raw SAR data and the InSAR analytics used in monitoring.",
+          "Interferometry is the step between raw SAR data and the InSAR analytics used in monitoring.",
         ],
       },
       "ground-deformation": {
@@ -1141,7 +1142,7 @@ export const en: Messages = {
         body: [
           "A persistent scatterer (PS) is a point on the ground that returns a strong, repeatable radar echo on every satellite pass. Typical examples are metal structures, building corners, bridges and exposed rock.",
           "PS-InSAR time series are built on these points. They make it possible to measure millimeter-scale displacement even in complex urban or industrial settings.",
-          "A dense network of persistent scatterers turns cities and infrastructure corridors into natural measurement networks.",
+          "A dense network of persistent scatterers gives cities and infrastructure corridors a set of measurement points.",
         ],
       },
       "space-monitoring": {
@@ -1150,7 +1151,7 @@ export const en: Messages = {
           "Observing assets and regions from orbit with satellite sensors such as SAR, continuously and over large areas.",
         body: [
           "Space monitoring uses Earth-observation satellites to keep watch over critical assets and regions without building dense ground networks everywhere.",
-          "Monitoring based on SAR radar is particularly well suited to measuring displacement: it works regardless of weather and time of day, at scales from a single structure to an entire basin.",
+          "Monitoring based on SAR radar is suited to measuring displacement. It works regardless of weather and time of day, at scales from a single structure to an entire basin.",
           "SAR Metrics delivers space monitoring as InSAR analytics: baselines, site-level monitoring, historical analysis and alerts.",
         ],
       },
@@ -1159,7 +1160,7 @@ export const en: Messages = {
         shortDefinition:
           "Displacement of ground or structures on the order of millimeters, measured by satellite radar interferometry.",
         body: [
-          "Millimetric displacement means that the movement being detected and tracked is on the order of millimeters per year or between consecutive satellite passes, far below what can be noticed early by eye.",
+          "Millimetric displacement means that the movement being detected and tracked is on the order of millimeters per year or between consecutive satellite passes. That is far below what can be noticed early by eye.",
           "InSAR measures the change in radar signal phase along the satellite line of sight and converts it into displacement time series for selected points and areas.",
           "Millimeter-scale signals often precede visible cracking, tilt and failure. They give time to respond.",
         ],
@@ -1192,12 +1193,12 @@ export const en: Messages = {
       {
         question: "What is InSAR analytics?",
         answer:
-          "InSAR analytics turns satellite interferometric measurements into practical information: displacement maps, time series, trends and alerts. SAR Metrics processes series of SAR images and makes the results available on a web platform, as files and by API, so teams can manage the risk from ground and structural movement.",
+          "InSAR analytics converts satellite interferometric measurements into displacement maps, time series, trends and alerts. SAR Metrics processes series of SAR images and makes the results available on a web platform, as files and by API, so teams can manage the risk from ground and structural movement.",
       },
       {
         question: "How accurate is satellite displacement measurement?",
         answer:
-          "With suitable viewing geometry and signal coherence, InSAR measures the displacement of persistent scatterers along the satellite line of sight with millimeter-level accuracy, comparable to ground-based methods. Accuracy depends on viewing geometry, atmospheric conditions, land cover and the processing method, which is why we scope the analysis to the asset and region.",
+          "With suitable viewing geometry and signal coherence, InSAR measures the displacement of persistent scatterers along the satellite line of sight with accuracy up to 1mm, comparable to ground-based methods under suitable conditions. Accuracy depends on viewing geometry, atmospheric conditions, land cover and the processing method. We scope the analysis to the asset and region.",
       },
       {
         question: "Does space monitoring work through cloud and at night?",
@@ -1207,7 +1208,7 @@ export const en: Messages = {
       {
         question: "Which industries are SAR Metrics InSAR solutions designed for?",
         answer:
-          "Our solutions are designed for road and rail infrastructure operators, construction companies and developers, mines, the oil and gas sector, insurers and civil protection services: anywhere that knowing about millimeter-scale displacement reduces risk or helps establish liability.",
+          "Our solutions are designed for road and rail infrastructure operators, construction companies and developers, mines, the oil and gas sector, insurers and civil protection services. They apply wherever knowing about millimeter-scale displacement reduces risk or helps establish liability.",
       },
       {
         question: "Can past displacement be reconstructed?",
@@ -1249,14 +1250,14 @@ export const en: Messages = {
       {
         question: "Are ground instruments needed?",
         answer:
-          "They are not required, but they remain valuable for calibration and local confirmation of results. InSAR analytics adds wide coverage and many years of history, including in places where sensors were never installed.",
+          "They are not required, but they remain useful for calibration and local confirmation of results. InSAR analytics adds wide coverage and many years of history, including in places where sensors were never installed.",
       },
     ],
     insarSolutions: [
       {
         question: "What InSAR solutions does SAR Metrics offer?",
         answer:
-          "Monitoring built around the needs of each industry: infrastructure and rail, mining, construction, oil and gas, insurance and geohazard protection. All solutions use the same satellite radar technology.",
+          "Monitoring for each industry: infrastructure and rail, mining, construction, oil and gas, insurance and geohazard protection. All solutions use the same satellite radar technology.",
       },
       {
         question: "Can one program cover different types of assets?",
@@ -1283,19 +1284,19 @@ export const en: Messages = {
       {
         question: "How does SAR Metrics space monitoring relate to InSAR?",
         answer:
-          "Our space monitoring is based on InSAR: it covers radar image acquisition, interferometric processing, analytics and alerts, in a form ready for everyday use.",
+          "Our space monitoring is based on InSAR. It covers radar image acquisition, interferometric processing, analytics and alerts, in a form ready for everyday use.",
       },
     ],
     offer: [
       {
         question: "How much does InSAR monitoring cost?",
         answer:
-          "There is no single rate. The price depends on the terrain, how often we measure, and the accuracy you need. At the low end it can be about $25 per square kilometre. Per square kilometre that is less than ground instruments or drones.",
+          "There is no single rate. The price depends on the terrain, how often we measure, and the accuracy you need. At the low end it is about $25 per square kilometre. Per square kilometre that is less than ground instruments or drones.",
       },
       {
         question: "How does that compare with the cost of one incident?",
         answer:
-          "A derailment tied to track condition, or a stoppage at an open-pit mine, runs into the millions: downtime, repairs, compensation and lost contracts. Monitoring is there to show movement on a track bed, slope or embankment before that happens. One avoided incident covers many years of the subscription.",
+          "A derailment tied to track condition, or a stoppage at an open-pit mine, costs millions. The total includes downtime, repairs, compensation and lost contracts. Monitoring shows movement on a track bed, slope or embankment before that happens. One avoided incident covers many years of the subscription.",
       },
       {
         question: "What is included in the subscription?",
@@ -1303,14 +1304,14 @@ export const en: Messages = {
           "Displacement maps, time series and trends, alerts on unusual movement, a historical baseline from the SAR archive where coverage exists, and recommendations on what to inspect first. You follow it on a web platform, with up to several measurements a month.",
       },
       {
-        question: "Is the accuracy really comparable to ground surveys?",
+        question: "Is the accuracy comparable to ground surveys?",
         answer:
-          "On suitable geometry and coherent targets, line-of-sight displacement is measured to the millimeter, in the same class as ground methods. The difference is coverage: a satellite measures a corridor or a region without instruments installed for the measurement itself, day and night, through cloud.",
+          "On suitable geometry and coherent targets, line-of-sight displacement is measured with accuracy up to 1mm, in the same class as ground methods. The difference is coverage. A satellite measures a corridor or a region without instruments installed for the measurement itself, day and night, through cloud.",
       },
       {
         question: "How do we start?",
         answer:
-          "Point us at an asset or a region. We check the available satellite data and show which displacements can be measured there. Many programmes start with the archive, then move to regular monitoring.",
+          "Name an asset or a region. We check the available satellite data and show which displacements can be measured there. Many programmes start with the archive, then move to regular monitoring.",
       },
     ],
   },

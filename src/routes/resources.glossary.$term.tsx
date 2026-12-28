@@ -53,7 +53,7 @@ export const Route = createFileRoute("/resources/glossary/$term")({
           <h1 className="text-display text-section">{t.glossary.termPage.notFound}</h1>
           <Link
             to="/resources/glossary"
-            className="mt-6 inline-block text-foreground/80 hover:text-foreground underline underline-offset-4"
+            className="mt-6 inline-flex items-center rounded-full border border-white/20 px-5 py-2.5 text-sm text-foreground/85 transition hover:border-white/40 hover:text-foreground"
           >
             {t.glossary.termPage.backToGlossary}
           </Link>
@@ -84,24 +84,24 @@ function GlossaryTermPage() {
       />
 
       <section className="container-x py-20 md:py-28">
-        <div className="max-w-3xl space-y-6 text-foreground/75 leading-relaxed text-base md:text-lg">
+        <div className="max-w-3xl space-y-6 rounded-[1.25rem] border border-white/10 bg-card/80 p-6 text-base leading-relaxed text-foreground/75 md:p-8 md:text-lg">
           {entry.body.map((paragraph) => (
             <p key={paragraph}>{paragraph}</p>
           ))}
         </div>
 
         {related.length > 0 && (
-          <div className="mt-16 border-t border-border pt-10">
-            <div className="text-xs uppercase tracking-[0.3em] text-muted-foreground mb-6">
+          <div className="mt-12">
+            <div className="mb-6 text-xs uppercase tracking-[0.28em] text-muted-foreground">
               {t.glossary.termPage.relatedTerms}
             </div>
-            <ul className="flex flex-wrap gap-x-6 gap-y-3">
+            <ul className="flex flex-wrap gap-3">
               {related.map((term) => (
                 <li key={term.slug}>
                   <Link
                     to="/resources/glossary/$term"
                     params={{ term: term.slug }}
-                    className="underline underline-offset-4 text-foreground/80 hover:text-foreground"
+                    className="inline-flex rounded-full border border-white/15 px-4 py-2 text-sm text-foreground/80 transition hover:border-white/35 hover:text-foreground"
                   >
                     {term.term}
                   </Link>

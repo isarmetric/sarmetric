@@ -55,36 +55,29 @@ function AboutPage() {
         height="short"
       />
 
-      <section className="container-x py-24 md:py-32">
-        <div className="grid md:grid-cols-12 gap-12">
-          <div className="md:col-span-4 text-xs uppercase tracking-[0.3em] text-muted-foreground">
-            {t.about.valuesEyebrow}
-          </div>
-          <ul className="md:col-span-8 space-y-12">
-            {values.map((v) => (
-              <li key={v.n} className="border-t border-border pt-6">
-                <div className="text-xs tracking-[0.3em] text-muted-foreground mb-4">
-                  {v.n}
-                </div>
-                <h3 className="text-display text-2xl md:text-3xl mb-3">{v.title}</h3>
-                <p className="text-foreground/70 max-w-2xl">{v.body}</p>
-              </li>
-            ))}
-          </ul>
-        </div>
+      <section className="container-x py-20 md:py-28">
+        <ul className="grid gap-4 md:grid-cols-3">
+          {values.map((v) => (
+            <li key={v.n} className="rounded-[1.25rem] border border-white/10 bg-card/80 p-6 md:p-7">
+              <div className="text-xs tracking-[0.24em] text-muted-foreground">{v.n}</div>
+              <h3 className="text-display mt-3 text-2xl">{v.title}</h3>
+              <p className="mt-3 text-sm leading-relaxed text-foreground/70">{v.body}</p>
+            </li>
+          ))}
+        </ul>
       </section>
 
-      <section className="border-t border-border">
-        <div className="container-x py-24 md:py-32">
-          <div className="text-xs uppercase tracking-[0.3em] text-muted-foreground mb-10">
-            {t.about.timelineEyebrow}
-          </div>
-          <ul className="divide-y divide-border border-y border-border">
-            {timeline.map((t) => (
-              <li key={t.year} className="grid md:grid-cols-12 gap-6 py-8">
-                <div className="md:col-span-2 text-display text-2xl">{t.year}</div>
-                <div className="md:col-span-3 text-foreground">{t.title}</div>
-                <div className="md:col-span-7 text-foreground/70">{t.body}</div>
+      <section className="border-t border-white/10">
+        <div className="container-x py-20 md:py-28">
+          <ul className="grid gap-4">
+            {timeline.map((item) => (
+              <li
+                key={item.year}
+                className="grid gap-4 rounded-[1.25rem] border border-white/10 bg-card/80 p-6 md:grid-cols-12 md:items-start md:p-7"
+              >
+                <div className="text-display text-2xl md:col-span-2">{item.year}</div>
+                <div className="text-foreground md:col-span-3">{item.title}</div>
+                <div className="text-sm leading-relaxed text-foreground/70 md:col-span-7">{item.body}</div>
               </li>
             ))}
           </ul>
